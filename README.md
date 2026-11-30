@@ -94,7 +94,7 @@ Keep credentials, tokens, personal paths, private endpoints and machine-specific
 
 ## [License](LICENSE)📜
 
-[ISC](LICENSE)
+[EUPL-1.2](https://spdx.org/licenses/EUPL-1.2)
 
 ---
 
