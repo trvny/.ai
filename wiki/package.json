@@ -10,7 +10,7 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^7.4.13",
-    "@astrojs/starlight": "^0.43.1"
+    "astro": "^7.4.14",
+    "@astrojs/starlight": "^0.43.2"
   }
 }
