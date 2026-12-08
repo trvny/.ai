@@ -159,15 +159,25 @@ jobs:
           if [[ "$MODE" == patch && "$(git rev-parse HEAD)" != "$HEAD_SHA" ]]; then
             echo "::error::Default branch moved; dispatch again"; exit 1
           fi
+      - name: Select preinstalled Node 24 for OIDC
+        if: vars.CODEX_AUTH == 'oidc'
+        shell: bash
+        run: |
+          set -euo pipefail
+          node_dir=$(find "$RUNNER_TOOL_CACHE/node" -mindepth 1 -maxdepth 1 -type d -name '24.*' | sort -V | tail -n 1)
+          [[ -n "$node_dir" && -x "$node_dir/x64/bin/node" ]]
+          "$node_dir/x64/bin/node" --disable-sigusr1 -e 'if (!process.execve) process.exit(1)'
+          echo "$node_dir/x64/bin" >> "$GITHUB_PATH"
       - name: Codex
         id: agent
         uses: openai/codex-action@7c536bb5d85a1862fb9196883f1e73ac7f857114 # v1
         with:
           openai-api-key: ${{ vars.CODEX_AUTH != 'oidc' && secrets.OPENAI_API_KEY || '' }}
           github-oidc: ${{ vars.CODEX_AUTH == 'oidc' }}
-          identity-provider-id: ${{ vars.CODEX_IDENTITY_PROVIDER_ID }}
-          service-account-id: ${{ vars.CODEX_SERVICE_ACCOUNT_ID }}
+          identity-provider-id: ${{ vars.CODEX_AUTH == 'oidc' && vars.CODEX_IDENTITY_PROVIDER_ID || '' }}
+          service-account-id: ${{ vars.CODEX_AUTH == 'oidc' && vars.CODEX_SERVICE_ACCOUNT_ID || '' }}
           prompt-file: ${{ runner.temp }}/codex-prompt.md
+          codex-version: ${{ vars.CODEX_VERSION }}
           model: ${{ inputs.model || vars.CODEX_MODEL }}
           effort: ${{ inputs.effort != 'default' && inputs.effort || vars.CODEX_EFFORT }}
           codex-args: '["--ephemeral"]'
