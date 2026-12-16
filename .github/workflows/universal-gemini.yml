@@ -298,7 +298,7 @@ jobs:
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_model: ${{ inputs.model || vars.GEMINI_MODEL }}
-          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || 'latest' }}
+          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || '0.74.0' }}
           gemini_debug: ${{ vars.GEMINI_DEBUG || 'false' }}
           upload_artifacts: ${{ vars.UPLOAD_ARTIFACTS || 'false' }}
           workflow_name: gemini-review
@@ -450,7 +450,7 @@ jobs:
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_model: ${{ vars.GEMINI_MODEL }}
-          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || 'latest' }}
+          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || '0.74.0' }}
           gemini_debug: ${{ vars.GEMINI_DEBUG || 'false' }}
           upload_artifacts: ${{ vars.UPLOAD_ARTIFACTS || 'false' }}
           workflow_name: gemini-${{ env.MODE }}
