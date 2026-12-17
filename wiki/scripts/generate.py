@@ -263,10 +263,12 @@ def emit():
         structured = {"@context": "https://schema.org", "@type": "TechArticle" if slug else "WebSite",
                       "name": title, "description": description, "url": url(slug),
                       "inLanguage": "en", "isAccessibleForFree": True,
-                      "author" if slug else "creator": {"@type": "Person", "@id": "https://bartek.lol/#creator",
-                                                        "name": "Bartek", "url": "https://bartek.lol/about/"},
                       "isPartOf": {"@type": "WebSite", "name": ".ai Wiki", "url": BASE} if slug
                       else {"@id": "https://bartek.lol/#website"}}
+        # Skill packages may have other authors; leave those unattributed.
+        if not slug.startswith("skills/"):
+            structured["author" if slug else "creator"] = {"@type": "Person", "@id": "https://bartek.lol/#creator",
+                                                           "name": "Bartek", "url": "https://bartek.lol/about/"}
         head = [{"tag": "script", "attrs": {"type": "application/ld+json"},
                  "content": json.dumps(structured, ensure_ascii=True).replace("<", "\\u003c")}]
         if slug:
