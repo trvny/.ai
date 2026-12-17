@@ -106,7 +106,7 @@ def page(slug, title, description, body, path=None):
 
 def markdown(path, title, description):
     body = read(path).lstrip("\ufeff")
-    body = re.sub(r"\A---\r?\n.*?\r?\n---\r?\n", "", body, count=1, flags=re.S)
+    body = re.sub(r"\A---\r?\n.*?\r?\n---\r?\n", "", body, count=1, flags=re.S).lstrip()
     body = re.sub(r"^# [^\n]+\n+", "", body, count=1)
     page(SOURCES[path], title, description, rewrite_links(body, path), path)
 
@@ -262,7 +262,11 @@ def emit():
             crumbs.insert(1, (GROUPS[group], group))
         structured = {"@context": "https://schema.org", "@type": "TechArticle" if slug else "WebSite",
                       "name": title, "description": description, "url": url(slug),
-                      "inLanguage": "en", "isAccessibleForFree": True}
+                      "inLanguage": "en", "isAccessibleForFree": True,
+                      "author" if slug else "creator": {"@type": "Person", "@id": "https://bartek.lol/#creator",
+                                                        "name": "Bartek", "url": "https://bartek.lol/about/"},
+                      "isPartOf": {"@type": "WebSite", "name": ".ai Wiki", "url": BASE} if slug
+                      else {"@id": "https://bartek.lol/#website"}}
         head = [{"tag": "script", "attrs": {"type": "application/ld+json"},
                  "content": json.dumps(structured, ensure_ascii=True).replace("<", "\\u003c")}]
         if slug:
