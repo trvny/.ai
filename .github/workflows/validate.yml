@@ -80,7 +80,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
       - run: npm --prefix wiki ci --no-audit --no-fund
       - run: npm --prefix wiki run build
 
