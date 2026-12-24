@@ -98,7 +98,7 @@ Updating a submodule is intentionally explicit. Your repository moves to a new c
 Most checkout actions do not fetch submodules unless asked. For GitHub Actions:
 
 ```yaml
-- uses: actions/checkout@v4
+- uses: actions/checkout@v7
   with:
     submodules: true
 ```

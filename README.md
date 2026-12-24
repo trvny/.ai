@@ -33,6 +33,9 @@ Later layers win. Reusable changes go upstream; local differences stay downstrea
 ├── AGENTS.md      canonical repository guidance
 ├── CLAUDE.md      symlink -> AGENTS.md
 ├── GEMINI.md      symlink -> AGENTS.md
+├── .github/       provider review workflows, validation, wiki deploy
+├── docs/          submodule guide, profile reference, Codex workflow
+├── wiki/          generated reference site (ai.bartek.lol)
 ├── profiles/      base profiles
 ├── examples/      overlay examples
 ├── schema/        profile schema
