@@ -142,18 +142,20 @@ jobs:
           ref: ${{ env.IS_PR == 'true' && format('refs/pull/{0}/head', env.NUMBER) || '' }}
           persist-credentials: false
 
-      # Pins live in .github/tools/gemini so Dependabot can bump them. Read from
-      # the workflow's own commit, never from the checked-out PR head.
+      # Pins live in trvny/.ai .github/tools/gemini so Dependabot can bump them.
+      # Copied workflows read them from its main; trvny/.ai itself uses the
+      # workflow's own commit, so a bump can be tried on its PR.
       - &tools
         name: Load tool versions
         env:
           GH_TOKEN: ${{ github.token }}
+          PINS_REF: ${{ github.repository == 'trvny/.ai' && github.workflow_sha || 'main' }}
         run: |
           set -euo pipefail
           pin() {
             local value
             value="$(gh api -H 'Accept: application/vnd.github.raw+json' \
-              "repos/$GITHUB_REPOSITORY/contents/.github/tools/gemini/$2?ref=$GITHUB_WORKFLOW_SHA" |
+              "repos/trvny/.ai/contents/.github/tools/gemini/$2?ref=$PINS_REF" |
               sed -nE "s#$3#\\1#p")"
             [[ "$value" =~ ^v?[0-9]+(\.[0-9]+)+$ ]] || { echo "::error::No $1 pin in $2"; exit 1; }
             echo "$1=$value" >> "$GITHUB_ENV"
