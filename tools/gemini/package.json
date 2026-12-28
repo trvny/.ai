@@ -1,0 +1,8 @@
+{
+  "name": "universal-gemini-tools",
+  "private": true,
+  "description": "Version pin for universal-gemini.yml.",
+  "dependencies": {
+    "@google/gemini-cli": "0.74.1"
+  }
+}

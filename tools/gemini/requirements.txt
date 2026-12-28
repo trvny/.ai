@@ -1,0 +1,2 @@
+# Version pin for universal-gemini.yml.
+json-repair==0.64.11
