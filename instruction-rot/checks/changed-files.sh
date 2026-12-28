@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root="${1:-${GITHUB_WORKSPACE:-$(git rev-parse --show-toplevel)}}"
+pattern='(^|/)(AGENTS|CLAUDE|GEMINI|CODEX)\.md$|(^|/)copilot-instructions\.md$|(^|/)\.github/instructions/.*\.instructions\.md$|(^|/)\.cursor/rules/.*\.mdc$|(^|/)\.(cursorrules|windsurfrules|clinerules)$'
+base="${BASE_SHA:-}"
+head="${HEAD_SHA:-${GITHUB_SHA:-HEAD}}"
+
+# Literal paths: Git quotes non-ASCII names by default.
+git=(git -C "$root" -c core.quotePath=false)
+
+list_all() {
+  "${git[@]}" ls-files | grep -E "$pattern" || true
+}
+
+if [[ -z "$base" || "$base" =~ ^0+$ ]] ||
+  ! git -C "$root" cat-file -e "${base}^{commit}" 2>/dev/null ||
+  ! git -C "$root" cat-file -e "${head}^{commit}" 2>/dev/null; then
+  list_all
+  exit 0
+fi
+
+# Harness changes, deletions included, re-check everything.
+if ! git -C "$root" diff --quiet "$base" "$head" -- \
+  instruction-rot .github/workflows/instruction-rot.yml; then
+  list_all
+  exit 0
+fi
+
+mapfile -t changed < <(
+  "${git[@]}" diff --name-only --diff-filter=ACMRT "$base" "$head"
+)
+
+for path in "${changed[@]}"; do
+  if [[ "$path" =~ $pattern && -f "$root/$path" ]]; then
+    printf '%s\n' "$path"
+  fi
+done

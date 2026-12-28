@@ -42,6 +42,7 @@ Later layers win. Reusable changes go upstream; local differences stay downstrea
 ├── tools/         composition helpers
 ├── tests/         core and repository contract tests
 ├── instructions/  reusable instructions
+├── instruction-rot/  shared action: instruction file checks
 ├── styles/        style guidance
 ├── templates/     project starters
 └── skills/        portable opt-in skills
