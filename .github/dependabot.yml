@@ -24,7 +24,7 @@ updates:
         patterns: ["*"]
   - package-ecosystem: "docker"
     # Version pins for universal-gemini.yml.
-    directory: "/.github/tools/gemini"
+    directory: "/tools/gemini"
     schedule:
       interval: "weekly"
       time: "21:37"
@@ -36,7 +36,7 @@ updates:
         patterns: ["*"]
   - package-ecosystem: "pip"
     # Version pins for universal-gemini.yml.
-    directory: "/.github/tools/gemini"
+    directory: "/tools/gemini"
     schedule:
       interval: "weekly"
       time: "21:37"
@@ -48,7 +48,7 @@ updates:
         patterns: ["*"]
   - package-ecosystem: "npm"
     # Version pins for universal-gemini.yml.
-    directory: "/.github/tools/gemini"
+    directory: "/tools/gemini"
     schedule:
       interval: "weekly"
       time: "21:37"
