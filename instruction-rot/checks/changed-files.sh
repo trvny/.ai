@@ -29,13 +29,8 @@ for path in "${changed[@]}"; do
   fi
 done
 
-if (( matched == 0 )); then
-  for path in "${changed[@]}"; do
-    case "$path" in
-      instruction-rot/*|.github/workflows/instruction-rot.yml)
-        list_all
-        break
-        ;;
-    esac
-  done
+# Harness changes, deletions included, re-check everything.
+if (( matched == 0 )) && ! git -C "$root" diff --quiet "$base" "$head" -- \
+  instruction-rot .github/workflows/instruction-rot.yml; then
+  list_all
 fi

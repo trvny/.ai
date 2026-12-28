@@ -30,7 +30,7 @@ try:
     for path in parts:
         with wave.open(str(path), "rb") as src:
             current = src.getparams()
-            signature = current[:4]
+            signature = current[:3] + current[4:]  # skip nframes
             if params is None:
                 params = current
                 expected = signature
