@@ -6,8 +6,11 @@ pattern='(^|/)(AGENTS|CLAUDE|GEMINI|CODEX)\.md$|(^|/)copilot-instructions\.md$|(
 base="${BASE_SHA:-}"
 head="${HEAD_SHA:-${GITHUB_SHA:-HEAD}}"
 
+# Literal paths: Git quotes non-ASCII names by default.
+git=(git -C "$root" -c core.quotePath=false)
+
 list_all() {
-  git -C "$root" ls-files | grep -E "$pattern" || true
+  "${git[@]}" ls-files | grep -E "$pattern" || true
 }
 
 if [[ -z "$base" || "$base" =~ ^0+$ ]] ||
@@ -17,20 +20,19 @@ if [[ -z "$base" || "$base" =~ ^0+$ ]] ||
   exit 0
 fi
 
+# Harness changes, deletions included, re-check everything.
+if ! git -C "$root" diff --quiet "$base" "$head" -- \
+  instruction-rot .github/workflows/instruction-rot.yml; then
+  list_all
+  exit 0
+fi
+
 mapfile -t changed < <(
-  git -C "$root" diff --name-only --diff-filter=ACMRT "$base" "$head"
+  "${git[@]}" diff --name-only --diff-filter=ACMRT "$base" "$head"
 )
-matched=0
 
 for path in "${changed[@]}"; do
   if [[ "$path" =~ $pattern && -f "$root/$path" ]]; then
     printf '%s\n' "$path"
-    matched=1
   fi
 done
-
-# Harness changes, deletions included, re-check everything.
-if (( matched == 0 )) && ! git -C "$root" diff --quiet "$base" "$head" -- \
-  instruction-rot .github/workflows/instruction-rot.yml; then
-  list_all
-fi
