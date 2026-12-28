@@ -142,6 +142,28 @@ jobs:
           ref: ${{ env.IS_PR == 'true' && format('refs/pull/{0}/head', env.NUMBER) || '' }}
           persist-credentials: false
 
+      # Pins live in .github/tools/gemini so Dependabot can bump them. Read from
+      # the workflow's own commit, never from the checked-out PR head.
+      - &tools
+        name: Load tool versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          pin() {
+            local value
+            value="$(gh api -H 'Accept: application/vnd.github.raw+json' \
+              "repos/$GITHUB_REPOSITORY/contents/.github/tools/gemini/$2?ref=$GITHUB_WORKFLOW_SHA" |
+              sed -nE "s#$3#\\1#p")"
+            [[ "$value" =~ ^v?[0-9]+(\.[0-9]+)+$ ]] || { echo "::error::No $1 pin in $2"; exit 1; }
+            echo "$1=$value" >> "$GITHUB_ENV"
+          }
+          pin GITHUB_MCP_VERSION Dockerfile '^FROM ghcr.io/github/github-mcp-server:([^ @]+).*'
+          pin YQ_VERSION Dockerfile '^FROM mikefarah/yq:([^ @]+).*'
+          pin ACTIONLINT_VERSION Dockerfile '^FROM rhysd/actionlint:([^ @]+).*'
+          pin JSON_REPAIR_VERSION requirements.txt '^json-repair==([^ ;]+).*'
+          pin GEMINI_CLI_PIN package.json '.*"@google/gemini-cli": "([^"]+)".*'
+
       - &ctx
         name: Collect context
         env:
@@ -181,11 +203,9 @@ jobs:
       - name: Lint and check changed files
         id: lint
         env:
-          KTLINT_VERSION: 1.8.0
+          # No Dependabot source for these two.
+          KTLINT_VERSION: 2.0.0
           JADX_VERSION: 1.5.7
-          YQ_VERSION: 4.55.1
-          ACTIONLINT_VERSION: 1.7.12
-          JSON_REPAIR_VERSION: 0.64.10
         run: |
           set -uo pipefail  # no -e: findings are data, not failures
           echo "started=$(date -u +%FT%TZ)" >> "$GITHUB_OUTPUT"
@@ -298,7 +318,7 @@ jobs:
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_model: ${{ inputs.model || vars.GEMINI_MODEL }}
-          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || '0.74.0' }}
+          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || env.GEMINI_CLI_PIN }}
           gemini_debug: ${{ vars.GEMINI_DEBUG || 'false' }}
           upload_artifacts: ${{ vars.UPLOAD_ARTIFACTS || 'false' }}
           workflow_name: gemini-review
@@ -318,7 +338,7 @@ jobs:
                   "command": "docker",
                   "args": ["run", "-i", "--rm",
                     "-e", "GITHUB_PERSONAL_ACCESS_TOKEN", "-e", "GITHUB_TOOLS", "-e", "GITHUB_LOCKDOWN_MODE",
-                    "ghcr.io/github/github-mcp-server:v2.0.3"],
+                    "ghcr.io/github/github-mcp-server:${{ env.GITHUB_MCP_VERSION }}"],
                   "includeTools": ["pull_request_read", "pull_request_review_write", "add_comment_to_pending_review"],
                   "env": {
                     "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}",
@@ -439,6 +459,7 @@ jobs:
       TITLE: ${{ github.event_name == 'issues' && github.event.issue.title || '' }}
     steps:
       - *checkout
+      - *tools
       - *ctx
 
       - &gemini
@@ -450,7 +471,7 @@ jobs:
         with:
           gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
           gemini_model: ${{ vars.GEMINI_MODEL }}
-          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || '0.74.0' }}
+          gemini_cli_version: ${{ vars.GEMINI_CLI_VERSION || env.GEMINI_CLI_PIN }}
           gemini_debug: ${{ vars.GEMINI_DEBUG || 'false' }}
           upload_artifacts: ${{ vars.UPLOAD_ARTIFACTS || 'false' }}
           workflow_name: gemini-${{ env.MODE }}
@@ -518,6 +539,7 @@ jobs:
       TITLE: ${{ github.event.issue.title }}
     steps:
       - *checkout
+      - *tools
       - *ctx
       - *gemini
       - *post
