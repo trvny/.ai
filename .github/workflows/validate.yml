@@ -24,7 +24,7 @@ jobs:
       - name: Instruction Rot
         id: instruction_rot
         continue-on-error: true
-        uses: $/instruction-rot
+        uses: $/.github/actions/instruction-rot
         with:
           base-sha: ${{ github.event.pull_request.base.sha || github.event.before }}
           head-sha: ${{ github.event.pull_request.head.sha || github.sha }}

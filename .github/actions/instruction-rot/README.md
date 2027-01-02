@@ -2,7 +2,7 @@
 
 Checks instruction files belonging to the **calling repository**, not shared
 instruction files. The rules and scripts live centrally in
-`trvny/.ai/instruction-rot/checks/`.
+`trvny/.ai/.github/actions/instruction-rot/checks/`.
 
 Use after `actions/checkout`; `fetch-depth: 0` enables accurate changed-file
 selection. When the comparison commits are unavailable, all tracked supported
@@ -14,7 +14,7 @@ downloading the language runtimes.
   with:
     fetch-depth: 0
     persist-credentials: false
-- uses: trvny/.ai/instruction-rot@<pinned-commit-sha> # vX.Y.Z
+- uses: trvny/.ai/.github/actions/instruction-rot@<pinned-commit-sha> # vX.Y.Z
   with:
     base-sha: ${{ github.event.pull_request.base.sha || github.event.before }}
     head-sha: ${{ github.event.pull_request.head.sha || github.sha }}

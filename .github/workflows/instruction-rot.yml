@@ -32,7 +32,7 @@ jobs:
       - name: Run Instruction Rot
         id: rot
         # `$/`: this repository at this workflow's own commit, not the caller's.
-        uses: $/instruction-rot
+        uses: $/.github/actions/instruction-rot
         with:
           base-sha: ${{ env.BASE_SHA }}
           head-sha: ${{ env.HEAD_SHA }}

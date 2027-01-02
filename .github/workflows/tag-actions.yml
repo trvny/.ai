@@ -7,7 +7,7 @@ on: # yamllint disable-line rule:truthy
   push:
     branches: [main]
     paths:
-      - "instruction-rot/**"
+      - ".github/actions/instruction-rot/**"
       - ".github/workflows/instruction-rot.yml"
 
 concurrency:
