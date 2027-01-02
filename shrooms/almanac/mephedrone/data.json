@@ -1,0 +1,133 @@
+{
+  "slug": "mephedrone",
+  "name": "Mephedrone",
+  "title": "MEOW MEOW",
+  "kind": "empathogen & stimulant, cathinone",
+  "also_called": [
+    "meow meow",
+    "drone",
+    "M-CAT",
+    "4-MMC"
+  ],
+  "mixture_line": 1199,
+  "chemistry": [
+    {
+      "name": "mephedrone",
+      "formula": "C11H15NO",
+      "weight": 177.24,
+      "pubchem_cid": 45266826,
+      "iupac": "2-(methylamino)-1-(4-methylphenyl)propan-1-one",
+      "inchikey": "YELGFTGWJGBAQU-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "5 to 8 min",
+      "peak": "45 to 60 min",
+      "total": "1.5 to 3 hours"
+    },
+    {
+      "how": "swallowed",
+      "onset": "15 to 45 min",
+      "peak": "2 to 4 hours",
+      "total": "3 to 6 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "25x-NBOMe",
+      "25x-NBOH",
+      "Tramadol",
+      "SNRIs",
+      "MAOIs",
+      "Serotonin releasers",
+      "SSRIs",
+      "5-HTP"
+    ],
+    "unsafe": [
+      "DXM",
+      "MDMA",
+      "Stimulants"
+    ],
+    "iffy": [
+      "Alcohol",
+      "MXE",
+      "Dissociatives"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/4_methylmethcathinone/4_methylmethcathinone.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Mephedrone"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Mephedrone"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "32087112",
+      "doi": "10.1016/j.brainres.2020.146740",
+      "first_author": "Mead J",
+      "title": "Mephedrone and MDMA: A comparative review",
+      "journal": "Brain Res",
+      "year": "2020"
+    },
+    {
+      "pmid": "28012094",
+      "doi": "10.1007/7854_2016_61",
+      "first_author": "Papaseit E",
+      "title": "Clinical Pharmacology of the Synthetic Cathinone Mephedrone",
+      "journal": "Curr Top Behav Neurosci",
+      "year": "2017"
+    },
+    {
+      "pmid": "26502870",
+      "doi": null,
+      "first_author": "Busardò FP",
+      "title": "Mephedrone related fatalities: a review",
+      "journal": "Eur Rev Med Pharmacol Sci",
+      "year": "2015"
+    },
+    {
+      "pmid": "40806784",
+      "doi": "10.3390/ijms26157656",
+      "first_author": "Michal O",
+      "title": "Mephedrone and Its Metabolites: A Narrative Review",
+      "journal": "Int J Mol Sci",
+      "year": "2025"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "1199 to 1208"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "1199 to 1223"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "1199 to 1273"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "1199 to 1348"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "1199 to 1498"
+    }
+  ]
+}

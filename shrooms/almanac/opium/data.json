@@ -1,0 +1,133 @@
+{
+  "slug": "opium",
+  "name": "Opium",
+  "title": "THE POPPY",
+  "kind": "opioid",
+  "also_called": [
+    "the poppy",
+    "laudanum",
+    "the pipe"
+  ],
+  "mixture_line": 159,
+  "chemistry": [
+    {
+      "name": "morphine",
+      "formula": "C17H19NO3",
+      "weight": 285.34,
+      "pubchem_cid": 5288826,
+      "iupac": "(4R,4aR,7S,7aR,12bS)-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinoline-7,9-diol",
+      "inchikey": "BQJCRHHNABKAKU-KBQPJGBKSA-N"
+    },
+    {
+      "name": "codeine",
+      "formula": "C18H21NO3",
+      "weight": 299.4,
+      "pubchem_cid": 5284371,
+      "iupac": "(4R,4aR,7S,7aR,12bS)-9-methoxy-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-ol",
+      "inchikey": "OROGSEYTTFOCAN-DNJOTXNNSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "10 to 30 min",
+      "peak": "2 to 3 hours",
+      "total": "4 to 6 hours"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [
+      "Alcohol",
+      "Benzodiazepines",
+      "DXM",
+      "GHB",
+      "GBL",
+      "Ketamine",
+      "MXE",
+      "Tramadol",
+      "Grapefruit"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "Stimulants",
+      "MAOIs",
+      "Nitrous",
+      "PCP"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/poppy/poppy.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Morphine"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Opium",
+      "https://en.wikipedia.org/wiki/Morphine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "30247870",
+      "doi": "10.1021/acschemneuro.8b00459",
+      "first_author": "Presley CC",
+      "title": "DARK Classics in Chemical Neuroscience: Opium, a Historical Perspective",
+      "journal": "ACS Chem Neurosci",
+      "year": "2018"
+    },
+    {
+      "pmid": "31336283",
+      "doi": "10.1016/j.forsciint.2019.06.006",
+      "first_author": "Martínez MA",
+      "title": "Opium poisoning in modern times. An overview",
+      "journal": "Forensic Sci Int",
+      "year": "2019"
+    },
+    {
+      "pmid": "24671624",
+      "doi": "10.1007/s00425-014-2056-8",
+      "first_author": "Beaudoin GA",
+      "title": "Benzylisoquinoline alkaloid biosynthesis in opium poppy",
+      "journal": "Planta",
+      "year": "2014"
+    },
+    {
+      "pmid": "32414545",
+      "doi": "10.1016/j.jemermed.2020.04.020",
+      "first_author": "Moghadam AT",
+      "title": "Opium-Related Lead Toxicity: An Integrative Review and Case Series",
+      "journal": "J Emerg Med",
+      "year": "2020"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "159 to 168"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "159 to 183"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "159 to 233"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "159 to 308"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "159 to 458"
+    }
+  ]
+}

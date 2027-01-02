@@ -1,0 +1,109 @@
+{
+  "slug": "ibogaine",
+  "name": "Ibogaine",
+  "title": "IBOGA",
+  "kind": "psychedelic, sort of, & an oneirogen, which means dream-maker",
+  "also_called": [
+    "iboga",
+    "eboga"
+  ],
+  "mixture_line": 1239,
+  "chemistry": [
+    {
+      "name": "ibogaine",
+      "formula": "C20H26N2O",
+      "weight": 310.4,
+      "pubchem_cid": 197060,
+      "iupac": "(1R,15R,17S,18S)-17-ethyl-7-methoxy-3,13-diazapentacyclo[13.3.1.02,10.04,9.013,18]nonadeca-2(10),4(9),5,7-tetraene",
+      "inchikey": "HSIBGVUMFOSJPD-CFDPKNGZSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "eaten",
+      "onset": "1 to 3 hours",
+      "peak": "4 to 8 hours of visions",
+      "total": "18 to 36 hours"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/ibogaine/ibogaine.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Ibogaine"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ibogaine",
+      "https://en.wikipedia.org/wiki/Tabernanthe_iboga"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "35012793",
+      "doi": "10.1016/j.jsat.2021.108717",
+      "first_author": "Köck P",
+      "title": "A systematic literature review of clinical trials and therapeutic applications of ibogaine",
+      "journal": "J Subst Abuse Treat",
+      "year": "2022"
+    },
+    {
+      "pmid": "30216039",
+      "doi": "10.1021/acschemneuro.8b00294",
+      "first_author": "Wasko MJ",
+      "title": "DARK Classics in Chemical Neuroscience: Ibogaine",
+      "journal": "ACS Chem Neurosci",
+      "year": "2018"
+    },
+    {
+      "pmid": "26807959",
+      "doi": "10.3109/15563650.2016.1138226",
+      "first_author": "Litjens RP",
+      "title": "How toxic is ibogaine?",
+      "journal": "Clin Toxicol (Phila)",
+      "year": "2016"
+    },
+    {
+      "pmid": "11705103",
+      "doi": "10.1016/s0099-9598(01)56005-8",
+      "first_author": "Alper KR",
+      "title": "Ibogaine: a review",
+      "journal": "Alkaloids Chem Biol",
+      "year": "2001"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "1239 to 1248"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "1239 to 1263"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "1239 to 1313"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "1239 to 1388"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "1239 to 1538"
+    }
+  ]
+}

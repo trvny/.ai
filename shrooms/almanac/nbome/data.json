@@ -1,0 +1,114 @@
+{
+  "slug": "nbome",
+  "name": "NBOMe",
+  "title": "N-BOMB",
+  "kind": "psychedelic, phenethylamine",
+  "also_called": [
+    "N-bomb",
+    "smiles",
+    "25I",
+    "Solaris"
+  ],
+  "mixture_line": 1519,
+  "chemistry": [
+    {
+      "name": "25I-NBOMe",
+      "formula": "C18H22INO3",
+      "weight": 427.3,
+      "pubchem_cid": 10251906,
+      "iupac": "2-(4-iodo-2,5-dimethoxyphenyl)-N-[(2-methoxyphenyl)methyl]ethanamine",
+      "inchikey": "ZFUOLNAKPBFDIJ-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "5 to 10 min",
+      "peak": "60 to 120 min",
+      "total": "4 to 6 hours"
+    },
+    {
+      "how": "under the tongue",
+      "onset": "15 to 120 min",
+      "peak": "2 to 4 hours",
+      "total": "6 to 10 hours"
+    }
+  ],
+  "tolerance": "shows up right away, half gone in 1 week, all gone in 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [
+      "Amphetamines",
+      "aMT",
+      "Cocaine",
+      "DXM",
+      "Tramadol"
+    ],
+    "iffy": [
+      "2C-T-x",
+      "5-MeO-xxt",
+      "Caffeine",
+      "Cannabis",
+      "DOx",
+      "MAOIs",
+      "MDMA",
+      "MXE"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/nbome/nbome.shtml",
+      "https://www.erowid.org/chemicals/2ci_nbome/2ci_nbome.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/25I-NBOMe"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/25I-NBOMe"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "37115704",
+      "doi": "10.1080/10408444.2023.2194907",
+      "first_author": "Herian M",
+      "title": "25X-NBOMe compounds - chemistry, pharmacology and toxicology. A comprehensive review",
+      "journal": "Crit Rev Toxicol",
+      "year": "2023"
+    },
+    {
+      "pmid": "28097528",
+      "doi": "10.1007/7854_2016_64",
+      "first_author": "Halberstadt AL",
+      "title": "Pharmacology and Toxicology of N-Benzylphenethylamine (\"NBOMe\") Hallucinogens",
+      "journal": "Curr Top Behav Neurosci",
+      "year": "2017"
+    },
+    {
+      "pmid": "26400534",
+      "doi": null,
+      "first_author": "Kyriakou C",
+      "title": "NBOMe: new potent hallucinogens--pharmacology, analytical methods, toxicities, fatalities: a review",
+      "journal": "Eur Rev Med Pharmacol Sci",
+      "year": "2015"
+    },
+    {
+      "pmid": "25659919",
+      "doi": "10.1016/j.psym.2014.11.002",
+      "first_author": "Suzuki J",
+      "title": "Toxicities associated with NBOMe ingestion-a novel class of potent hallucinogens: a review of the literature",
+      "journal": "Psychosomatics",
+      "year": "2015"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "All you get",
+      "lines": 10,
+      "read": "1519 to 1528"
+    }
+  ]
+}

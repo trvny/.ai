@@ -1,0 +1,95 @@
+{
+  "slug": "heroin",
+  "name": "Heroin",
+  "title": "HEROIN",
+  "kind": "opioid",
+  "also_called": [
+    "dope",
+    "smack",
+    "junk",
+    "diamorphine"
+  ],
+  "mixture_line": 222,
+  "chemistry": [
+    {
+      "name": "diacetylmorphine",
+      "formula": "C21H23NO5",
+      "weight": 369.4,
+      "pubchem_cid": 5462328,
+      "iupac": "[(4R,4aR,7S,7aR,12bS)-9-acetyloxy-3-methyl-2,4,4a,7,7a,13-hexahydro-1H-4,12-methanobenzofuro[3,2-e]isoquinolin-7-yl] acetate",
+      "inchikey": "GVGLGOZIDCSQPN-PVHGPHFFSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "10 to 60 sec",
+      "peak": "1 to 90 min",
+      "total": "3 to 7 hours"
+    },
+    {
+      "how": "smoked",
+      "onset": "5 to 10 sec",
+      "peak": "15 to 30 min",
+      "total": "3 to 5 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "Alcohol",
+      "Benzodiazepines",
+      "DXM",
+      "GHB",
+      "GBL",
+      "Ketamine",
+      "MXE",
+      "Tramadol",
+      "Grapefruit"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "MAOIs",
+      "Nitrous",
+      "PCP",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/heroin/heroin.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Heroin"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Heroin"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "27511799",
+      "doi": "10.1111/add.13516",
+      "first_author": "Darke S",
+      "title": "Heroin overdose",
+      "journal": "Addiction",
+      "year": "2016"
+    },
+    {
+      "pmid": "25581144",
+      "doi": "10.1146/annurev-publhealth-031914-122957",
+      "first_author": "Kolodny A",
+      "title": "The prescription opioid and heroin crisis: a public health approach to an epidemic of addiction",
+      "journal": "Annu Rev Public Health",
+      "year": "2015"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "All you get",
+      "lines": 10,
+      "read": "222 to 231"
+    }
+  ]
+}

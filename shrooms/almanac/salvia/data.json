@@ -1,0 +1,102 @@
+{
+  "slug": "salvia",
+  "name": "Salvia",
+  "title": "SALVIA",
+  "kind": "atypical hallucinogen, diterpenoid",
+  "also_called": [
+    "ska María Pastora",
+    "the Shepherdess",
+    "diviner's sage"
+  ],
+  "mixture_line": 1439,
+  "chemistry": [
+    {
+      "name": "salvinorin A",
+      "formula": "C23H28O8",
+      "weight": 432.5,
+      "pubchem_cid": 128563,
+      "iupac": "methyl (2S,4aR,6aR,7R,9S,10aS,10bR)-9-acetyloxy-2-(furan-3-yl)-6a,10b-dimethyl-4,10-dioxo-2,4a,5,6,7,8,9,10a-octahydro-1H-benzo[f]isochromene-7-carboxylate",
+      "inchikey": "OBSYBRPAKCASQB-AGQYDFLVSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "smoked",
+      "onset": "15 to 60 sec",
+      "peak": "",
+      "total": "15 to 90 min"
+    },
+    {
+      "how": "under the tongue",
+      "onset": "10 to 20 min",
+      "peak": "",
+      "total": "30 to 90 min"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/salvia/salvia.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Salvinorin%20A",
+      "https://psychonautwiki.org/wiki/Salvia%20divinorum"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Salvia_divinorum",
+      "https://en.wikipedia.org/wiki/Salvinorin_A"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "33164503",
+      "doi": "10.1021/acschemneuro.0c00608",
+      "first_author": "Hernández-Alvarado RB",
+      "title": "DARK Classics in Chemical Neuroscience: Salvinorin A",
+      "journal": "ACS Chem Neurosci",
+      "year": "2020"
+    },
+    {
+      "pmid": "42638533",
+      "doi": "10.1177/02698811261473385",
+      "first_author": "Zürrer WE",
+      "title": "Salvinorin A in humans: A systematic review of pharmacokinetics, pharmacodynamics, and safety",
+      "journal": "J Psychopharmacol",
+      "year": "2026"
+    },
+    {
+      "pmid": "21444610",
+      "doi": "10.1124/pr.110.003244",
+      "first_author": "Cunningham CW",
+      "title": "Neuropharmacology of the naturally occurring kappa-opioid hallucinogen salvinorin A",
+      "journal": "Pharmacol Rev",
+      "year": "2011"
+    },
+    {
+      "pmid": "22358078",
+      "doi": "10.1016/s1734-1140(11)70694-6",
+      "first_author": "Listos J",
+      "title": "Pharmacological activity of salvinorin A, the major component of Salvia divinorum",
+      "journal": "Pharmacol Rep",
+      "year": "2011"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Light",
+      "lines": 10,
+      "read": "1439 to 1448"
+    },
+    {
+      "dose": "Common",
+      "lines": 25,
+      "read": "1439 to 1463"
+    }
+  ]
+}

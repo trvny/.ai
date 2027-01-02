@@ -1,0 +1,124 @@
+{
+  "slug": "amphetamine",
+  "name": "Amphetamine",
+  "title": "SPEED",
+  "kind": "stimulant",
+  "also_called": [
+    "speed",
+    "bennies",
+    "dexies",
+    "Adderall"
+  ],
+  "mixture_line": 892,
+  "chemistry": [
+    {
+      "name": "amphetamine",
+      "formula": "C9H13N",
+      "weight": 135.21,
+      "pubchem_cid": 3007,
+      "iupac": "1-phenylpropan-2-amine",
+      "inchikey": "KWTSXDURSIMDCE-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "30 to 45 min",
+      "peak": "2.5 to 4 hours",
+      "total": "6 to 8 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "Tramadol",
+      "aMT",
+      "MAOIs"
+    ],
+    "unsafe": [
+      "DXM",
+      "PCP",
+      "25x-NBOMe",
+      "2C-T-x",
+      "5-MeO-xxT",
+      "DOx"
+    ],
+    "iffy": [
+      "Alcohol",
+      "GHB",
+      "GBL",
+      "Opioids",
+      "Cocaine",
+      "Cannabis",
+      "Caffeine",
+      "Ketamine",
+      "Methoxetamine",
+      "Psychedelics"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/amphetamines/amphetamines.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Amphetamine"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Amphetamine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "23539642",
+      "doi": "10.1177/0269881113482532",
+      "first_author": "Heal DJ",
+      "title": "Amphetamine, past and present--a pharmacological and clinical perspective",
+      "journal": "J Psychopharmacol",
+      "year": "2013"
+    },
+    {
+      "pmid": "29428394",
+      "doi": "10.1016/j.neubiorev.2018.02.001",
+      "first_author": "Faraone SV",
+      "title": "The pharmacology of amphetamine and methylphenidate: Relevance to the neurobiology of attention-deficit/hyperactivity disorder and other psychiatric comorbidities",
+      "journal": "Neurosci Biobehav Rev",
+      "year": "2018"
+    },
+    {
+      "pmid": "32185696",
+      "doi": "10.1007/s40263-020-00711-x",
+      "first_author": "Siefried KJ",
+      "title": "Pharmacological Treatment of Methamphetamine/Amphetamine Dependence: A Systematic Review",
+      "journal": "CNS Drugs",
+      "year": "2020"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "892 to 901"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "892 to 916"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "892 to 966"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "892 to 1041"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "892 to 1191"
+    }
+  ]
+}

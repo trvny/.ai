@@ -1,0 +1,113 @@
+{
+  "slug": "fentanyl",
+  "name": "Fentanyl",
+  "title": "FENTANYL",
+  "kind": "opioid",
+  "also_called": [
+    "fent",
+    "blues when it's fake pills"
+  ],
+  "mixture_line": 1905,
+  "chemistry": [
+    {
+      "name": "fentanyl",
+      "formula": "C22H28N2O",
+      "weight": 336.5,
+      "pubchem_cid": 3345,
+      "iupac": "N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]propanamide",
+      "inchikey": "PJMPHNIQZUBGLI-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "patch, from a doctor",
+      "onset": "hours",
+      "peak": "",
+      "total": "2 to 3 days"
+    },
+    {
+      "how": "any other way",
+      "onset": "can be a minute or two",
+      "peak": "",
+      "total": "the high's short. the not breathing can come back after the naloxone quits"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "SNRIs",
+      "Alcohol",
+      "Benzodiazepines",
+      "DXM",
+      "GHB",
+      "GBL",
+      "Ketamine",
+      "MXE",
+      "Tramadol",
+      "Grapefruit",
+      "MAOIs",
+      "Serotonin releasers",
+      "SSRIs",
+      "5-HTP"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "Nitrous",
+      "PCP",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/pharms/fentanyl/fentanyl.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Fentanyl"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Fentanyl"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "37788600",
+      "doi": "10.1097/ADM.0000000000001185",
+      "first_author": "Bird HE",
+      "title": "Fentanyl Absorption, Distribution, Metabolism, and Excretion: Narrative Review and Clinical Significance Related to Illicitly Manufactured Fentanyl",
+      "journal": "J Addict Med",
+      "year": "2023"
+    },
+    {
+      "pmid": "29042317",
+      "doi": "10.1016/j.neuropharm.2017.10.016",
+      "first_author": "Armenian P",
+      "title": "Fentanyl, fentanyl analogs and novel synthetic opioids: A comprehensive review",
+      "journal": "Neuropharmacology",
+      "year": "2018"
+    },
+    {
+      "pmid": "34030211",
+      "doi": "10.1111/bph.15573",
+      "first_author": "Kelly E",
+      "title": "The anomalous pharmacology of fentanyl",
+      "journal": "Br J Pharmacol",
+      "year": "2023"
+    },
+    {
+      "pmid": "30528374",
+      "doi": "10.1016/j.neubiorev.2018.12.005",
+      "first_author": "Comer SD",
+      "title": "Fentanyl: Receptor pharmacology, abuse potential, and implications for treatment",
+      "journal": "Neurosci Biobehav Rev",
+      "year": "2019"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "All there is",
+      "lines": 10,
+      "read": "1905 to 1914"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "nitrous-oxide",
+  "name": "Nitrous oxide",
+  "title": "LAUGHING GAS",
+  "kind": "dissociative, inhaled",
+  "also_called": [
+    "laughing gas",
+    "whippets",
+    "nangs",
+    "balloons"
+  ],
+  "mixture_line": 919,
+  "chemistry": [
+    {
+      "name": "nitrous oxide",
+      "formula": "N2O",
+      "weight": 44.013,
+      "pubchem_cid": 948,
+      "iupac": "nitrous oxide",
+      "inchikey": "GQPLMRYTRLFLPF-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "inhaled",
+      "onset": "5 to 10 sec",
+      "peak": "15 to 30 sec",
+      "total": "1 to 5 min"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": [
+      "Alcohol",
+      "GHB",
+      "GBL",
+      "Opioids",
+      "Tramadol"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/nitrous/nitrous.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Nitrous"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Nitrous_oxide",
+      "https://en.wikipedia.org/wiki/Recreational_use_of_nitrous_oxide"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "26496821",
+      "doi": "10.1016/j.yrtph.2015.10.017",
+      "first_author": "van Amsterdam J",
+      "title": "Recreational nitrous oxide use: Prevalence and risks",
+      "journal": "Regul Toxicol Pharmacol",
+      "year": "2015"
+    },
+    {
+      "pmid": "33770366",
+      "doi": "10.1007/s12640-021-00352-y",
+      "first_author": "Xiang Y",
+      "title": "Recreational Nitrous Oxide Abuse: Prevalence, Neurotoxicity, and Treatment",
+      "journal": "Neurotox Res",
+      "year": "2021"
+    },
+    {
+      "pmid": "38133363",
+      "doi": "10.3390/toxics11120962",
+      "first_author": "Gernez E",
+      "title": "Nitrous Oxide Abuse: Clinical Outcomes, Pharmacology, Pharmacokinetics, Toxicity and Impact on Metabolism",
+      "journal": "Toxics",
+      "year": "2023"
+    },
+    {
+      "pmid": "41326290",
+      "doi": "10.1016/j.ebiom.2025.106023",
+      "first_author": "Gill K",
+      "title": "Nitrous oxide for the treatment of depression: a systematic review and meta-analysis",
+      "journal": "EBioMedicine",
+      "year": "2025"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "One breath",
+      "lines": 10,
+      "read": "919 to 928"
+    }
+  ]
+}

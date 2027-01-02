@@ -1,0 +1,102 @@
+{
+  "slug": "kratom",
+  "name": "Kratom",
+  "title": "KRATOM",
+  "kind": "opioid & stimulant",
+  "also_called": [
+    "ketum",
+    "biak",
+    "thom"
+  ],
+  "mixture_line": 1679,
+  "chemistry": [
+    {
+      "name": "mitragynine",
+      "formula": "C23H30N2O4",
+      "weight": 398.5,
+      "pubchem_cid": 3034396,
+      "iupac": "methyl (E)-2-[(2S,3S,12bS)-3-ethyl-8-methoxy-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+      "inchikey": "LELBFTMXCIIKKX-QVRQZEMUSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "20 to 40 min",
+      "peak": "1 to 2 hours",
+      "total": "2 to 4 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "Alcohol",
+      "Benzodiazepines",
+      "DXM",
+      "GHB",
+      "GBL",
+      "Ketamine",
+      "MXE",
+      "Tramadol",
+      "Grapefruit"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "MAOIs",
+      "Nitrous",
+      "PCP",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/kratom/kratom.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Kratom"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Kratom",
+      "https://en.wikipedia.org/wiki/Mitragynine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "32682371",
+      "doi": "10.2174/1389450121666200719011653",
+      "first_author": "Bin Abdullah MFIL",
+      "title": "Kratom Dependence and Treatment Options: A Comprehensive Review of the Literature",
+      "journal": "Curr Drug Targets",
+      "year": "2020"
+    },
+    {
+      "pmid": "38217374",
+      "doi": "10.1080/17512433.2024.2305798",
+      "first_author": "McCurdy CR",
+      "title": "An update on the clinical pharmacology of kratom: uses, abuse potential, and future considerations",
+      "journal": "Expert Rev Clin Pharmacol",
+      "year": "2024"
+    },
+    {
+      "pmid": "41275505",
+      "doi": "10.1080/13880209.2025.2590311",
+      "first_author": "Alsbrook S",
+      "title": "From kratom to 7-hydroxymitragynine: evolution of a natural remedy into a public-health threat",
+      "journal": "Pharm Biol",
+      "year": "2025"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Front door",
+      "lines": 10,
+      "read": "1679 to 1688"
+    },
+    {
+      "dose": "Back door",
+      "lines": 25,
+      "read": "1689 to 1713"
+    }
+  ]
+}

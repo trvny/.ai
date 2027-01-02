@@ -1,0 +1,121 @@
+{
+  "slug": "lsd",
+  "name": "LSD",
+  "title": "ACID",
+  "kind": "psychedelic, lysergamide",
+  "also_called": [
+    "acid",
+    "tabs",
+    "blotter",
+    "Lucy"
+  ],
+  "mixture_line": 319,
+  "chemistry": [
+    {
+      "name": "LSD",
+      "formula": "C20H25N3O",
+      "weight": 323.4,
+      "pubchem_cid": 5761,
+      "iupac": "(6aR,9R)-N,N-diethyl-7-methyl-6,6a,8,9-tetrahydro-4H-indolo[4,3-fg]quinoline-9-carboxamide",
+      "inchikey": "VAYOSLLFUXYJDT-RDTXWAMCSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "under the tongue",
+      "onset": "15 to 30 min",
+      "peak": "3 to 5 hours",
+      "total": "8 to 12 hours"
+    }
+  ],
+  "tolerance": "shows up right away, all gone in 5 days",
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [
+      "Tramadol",
+      "Deliriants",
+      "Tricyclic antidepressants",
+      "Ritonavir"
+    ],
+    "iffy": [
+      "Cannabis",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/lsd/lsd.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/LSD"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/LSD",
+      "https://en.wikipedia.org/wiki/History_of_LSD"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "19040555",
+      "doi": "10.1111/j.1755-5949.2008.00059.x",
+      "first_author": "Passie T",
+      "title": "The pharmacology of lysergic acid diethylamide: a review",
+      "journal": "CNS Neurosci Ther",
+      "year": "2008"
+    },
+    {
+      "pmid": "31266388",
+      "doi": "10.1080/03602532.2019.1638931",
+      "first_author": "Libânio Osório Marta RF",
+      "title": "Metabolism of lysergic acid diethylamide (LSD): an update",
+      "journal": "Drug Metab Rev",
+      "year": "2019"
+    },
+    {
+      "pmid": "34451890",
+      "doi": "10.3390/ph14080793",
+      "first_author": "Więckiewicz G",
+      "title": "Lysergic Acid Diethylamide, Psilocybin and Dimethyltryptamine in Depression Treatment: A Systematic Review",
+      "journal": "Pharmaceuticals (Basel)",
+      "year": "2021"
+    },
+    {
+      "pmid": "37603260",
+      "doi": "10.1007/s40263-023-01008-5",
+      "first_author": "Inserra A",
+      "title": "Lysergic Acid Diethylamide (LSD) for the Treatment of Anxiety Disorders: Preclinical and Clinical Evidence",
+      "journal": "CNS Drugs",
+      "year": "2023"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "319 to 328"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "319 to 343"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "319 to 393"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "319 to 468"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "319 to 618"
+    }
+  ]
+}

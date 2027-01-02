@@ -1,0 +1,97 @@
+{
+  "slug": "tobacco",
+  "name": "Tobacco",
+  "title": "TOBACCO",
+  "kind": "stimulant",
+  "also_called": [
+    "smokes",
+    "snuff",
+    "dip",
+    "mapacho",
+    "vapes"
+  ],
+  "mixture_line": 1599,
+  "chemistry": [
+    {
+      "name": "nicotine",
+      "formula": "C10H14N2",
+      "weight": 162.23,
+      "pubchem_cid": 89594,
+      "iupac": "3-[(2S)-1-methylpyrrolidin-2-yl]pyridine",
+      "inchikey": "SNICXCGAKADSCV-JTQLQIEISA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "in the cheek",
+      "onset": "3 to 15 min",
+      "peak": "5 to 20 min",
+      "total": "45 to 90 min"
+    },
+    {
+      "how": "smoked",
+      "onset": "5 to 20 sec",
+      "peak": "2 to 5 min",
+      "total": "1 to 3 hours"
+    }
+  ],
+  "tolerance": "builds fast with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/tobacco/tobacco.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Nicotine"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Nicotine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "37834017",
+      "doi": "10.3390/ijms241914570",
+      "first_author": "Sansone L",
+      "title": "Nicotine: From Discovery to Biological Effects",
+      "journal": "Int J Mol Sci",
+      "year": "2023"
+    },
+    {
+      "pmid": "37832393",
+      "doi": "10.1016/j.conb.2023.102797",
+      "first_author": "Kim K",
+      "title": "Nicotine addiction: More than just dopamine",
+      "journal": "Curr Opin Neurobiol",
+      "year": "2023"
+    },
+    {
+      "pmid": "35332148",
+      "doi": "10.1038/s41572-022-00346-w",
+      "first_author": "Le Foll B",
+      "title": "Tobacco and nicotine use",
+      "journal": "Nat Rev Dis Primers",
+      "year": "2022"
+    },
+    {
+      "pmid": "25638335",
+      "doi": "10.1007/978-3-319-13482-6_4",
+      "first_author": "McLaughlin I",
+      "title": "Nicotine withdrawal",
+      "journal": "Curr Top Behav Neurosci",
+      "year": "2015"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "One",
+      "lines": 10,
+      "read": "1599 to 1608"
+    }
+  ]
+}

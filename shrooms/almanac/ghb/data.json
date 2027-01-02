@@ -1,0 +1,113 @@
+{
+  "slug": "ghb",
+  "name": "GHB",
+  "title": "GHB",
+  "kind": "depressant",
+  "also_called": [
+    "G",
+    "liquid X",
+    "Xyrem when it's medicine"
+  ],
+  "mixture_line": 399,
+  "chemistry": [
+    {
+      "name": "GHB",
+      "formula": "C4H8O3",
+      "weight": 104.1,
+      "pubchem_cid": 10413,
+      "iupac": "4-hydroxybutanoic acid",
+      "inchikey": "SJZRECIVHVDYJC-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "5 to 30 min",
+      "peak": "45 to 90 min",
+      "total": "1.5 to 2.5 hours"
+    }
+  ],
+  "tolerance": "several days of steady use does it, all gone in 7 to 14 days",
+  "interactions": {
+    "dangerous": [
+      "Ketamine",
+      "MXE",
+      "DXM",
+      "PCP",
+      "Alcohol",
+      "Opioids",
+      "Tramadol",
+      "Benzodiazepines"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "Nitrous",
+      "Amphetamines",
+      "MDMA",
+      "Cocaine"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/ghb/ghb.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/GHB"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/%CE%93-Hydroxybutyric_acid"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "32597141",
+      "doi": "10.2478/aiht-2020-71-3314",
+      "first_author": "Marinelli E",
+      "title": "Gamma-hydroxybutyrate abuse: pharmacology and poisoning and withdrawal management",
+      "journal": "Arh Hig Rada Toksikol",
+      "year": "2020"
+    },
+    {
+      "pmid": "30307336",
+      "doi": "10.1080/15563650.2018.1519194",
+      "first_author": "Busardò FP",
+      "title": "Interpreting γ-hydroxybutyrate concentrations for clinical and forensic purposes",
+      "journal": "Clin Toxicol (Phila)",
+      "year": "2019"
+    },
+    {
+      "pmid": "37343712",
+      "doi": "10.1016/j.yrtph.2023.105435",
+      "first_author": "Dufayet L",
+      "title": "Gamma-hydroxybutyrate (GHB), 1,4-butanediol (1,4BD), and gamma-butyrolactone (GBL) intoxication: A state-of-the-art review",
+      "journal": "Regul Toxicol Pharmacol",
+      "year": "2023"
+    },
+    {
+      "pmid": "26256488",
+      "doi": null,
+      "first_author": "Couper FJ",
+      "title": "γ-Hydroxybutyrate (GHB) - Effects on Human Performance and Behavior",
+      "journal": "Forensic Sci Rev",
+      "year": "2002"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "One",
+      "lines": 1,
+      "read": "399"
+    },
+    {
+      "dose": "One more",
+      "lines": 1,
+      "read": "400"
+    },
+    {
+      "dose": "One more",
+      "lines": 1,
+      "read": "401"
+    }
+  ]
+}

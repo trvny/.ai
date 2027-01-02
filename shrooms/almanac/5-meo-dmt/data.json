@@ -1,0 +1,112 @@
+{
+  "slug": "5-meo-dmt",
+  "name": "5-MeO-DMT",
+  "title": "THE TOAD",
+  "kind": "psychedelic, tryptamine",
+  "also_called": [
+    "the toad",
+    "bufo",
+    "mebufotenin"
+  ],
+  "mixture_line": 1020,
+  "chemistry": [
+    {
+      "name": "5-MeO-DMT",
+      "formula": "C13H18N2O",
+      "weight": 218.29,
+      "pubchem_cid": 1832,
+      "iupac": "2-(5-methoxy-1H-indol-3-yl)-N,N-dimethylethanamine",
+      "inchikey": "ZSTKHSQDNIGFLM-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "1 to 10 min",
+      "peak": "10 to 40 min",
+      "total": "2 to 3 hours"
+    },
+    {
+      "how": "smoked",
+      "onset": "5 to 60 sec",
+      "peak": "5 to 15 min",
+      "total": "20 to 40 min"
+    }
+  ],
+  "tolerance": "shows up right away, half gone in 1 hour, all gone in 2 hours",
+  "interactions": {
+    "dangerous": [
+      "aMT",
+      "MAOIs",
+      "PCP"
+    ],
+    "unsafe": [
+      "Amphetamines",
+      "Cocaine",
+      "DXM",
+      "Tramadol"
+    ],
+    "iffy": [
+      "2C-T-x",
+      "2C-x",
+      "Cannabis",
+      "DOx",
+      "MDMA",
+      "Mescaline",
+      "NBOMe"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/5meo_dmt/5meo_dmt.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/5-MeO-DMT"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Colorado_River_toad"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "34666554",
+      "doi": "10.1177/02698811211050543",
+      "first_author": "Ermakova AO",
+      "title": "A narrative synthesis of research with 5-MeO-DMT",
+      "journal": "J Psychopharmacol",
+      "year": "2022"
+    },
+    {
+      "pmid": "35149998",
+      "doi": "10.1111/jnc.15587",
+      "first_author": "Reckweg JT",
+      "title": "The clinical pharmacology and potential therapeutic applications of 5-methoxy-N,N-dimethyltryptamine (5-MeO-DMT)",
+      "journal": "J Neurochem",
+      "year": "2022"
+    },
+    {
+      "pmid": "38072874",
+      "doi": "10.1007/s00213-023-06517-1",
+      "first_author": "Dourron HM",
+      "title": "5-MeO-DMT: An atypical psychedelic with unique pharmacology, phenomenology & risk?",
+      "journal": "Psychopharmacology (Berl)",
+      "year": "2025"
+    },
+    {
+      "pmid": "42983054",
+      "doi": "10.1007/s40263-026-01346-0",
+      "first_author": "Likić R",
+      "title": "From Toad Venom to Drug Development: The Clinical Pharmacology of Mebufotenin (5-MeO-DMT) in Treatment-Resistant Depression",
+      "journal": "CNS Drugs",
+      "year": "2026"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Whatever they gave you",
+      "lines": 10,
+      "read": "1020 to 1029"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "cannabis",
+  "name": "Cannabis",
+  "title": "GRASS",
+  "kind": "cannabinoid",
+  "also_called": [
+    "grass",
+    "weed",
+    "pot",
+    "ganja",
+    "hash"
+  ],
+  "mixture_line": 719,
+  "chemistry": [
+    {
+      "name": "THC",
+      "formula": "C21H30O2",
+      "weight": 314.5,
+      "pubchem_cid": 16078,
+      "iupac": "(6aR,10aR)-6,6,9-trimethyl-3-pentyl-6a,7,8,10a-tetrahydrobenzo[c]chromen-1-ol",
+      "inchikey": "CYQFCXCEBYINGO-IAGOWNOFSA-N"
+    },
+    {
+      "name": "CBD",
+      "formula": "C21H30O2",
+      "weight": 314.5,
+      "pubchem_cid": 644019,
+      "iupac": "2-[(1R,6R)-3-methyl-6-prop-1-en-2-ylcyclohex-2-en-1-yl]-5-pentylbenzene-1,3-diol",
+      "inchikey": "QHMBSVQNZZTUGM-ZWKOTPCHSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "20 to 60 min",
+      "peak": "1 to 2 hours",
+      "total": "4 to 10 hours"
+    },
+    {
+      "how": "smoked",
+      "onset": "0.1 to 10 min",
+      "peak": "15 to 45 min",
+      "total": "2.5 to 5 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 1 to 2 weeks, all gone in 2 to 3 weeks",
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "2C-T-x",
+      "2C-x",
+      "5-MeO-xxT",
+      "Amphetamines",
+      "aMT",
+      "Cocaine",
+      "DMT",
+      "DOx",
+      "LSD",
+      "Mescaline",
+      "Mushrooms",
+      "25x-NBOMe"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/cannabis/cannabis.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Cannabis"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Cannabis_(drug)",
+      "https://en.wikipedia.org/wiki/Tetrahydrocannabinol"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "41296368",
+      "doi": "10.1001/jama.2025.19433",
+      "first_author": "Hsu M",
+      "title": "Therapeutic Use of Cannabis and Cannabinoids: A Review",
+      "journal": "JAMA",
+      "year": "2026"
+    },
+    {
+      "pmid": "41801216",
+      "doi": "10.1001/jamainternmed.2025.8215",
+      "first_author": "Kansagara D",
+      "title": "Cannabis and Mental Health: A Review",
+      "journal": "JAMA Intern Med",
+      "year": "2026"
+    },
+    {
+      "pmid": "33627670",
+      "doi": "10.1038/s41572-021-00247-4",
+      "first_author": "Connor JP",
+      "title": "Cannabis use and cannabis use disorder",
+      "journal": "Nat Rev Dis Primers",
+      "year": "2021"
+    },
+    {
+      "pmid": "36410907",
+      "doi": "10.1016/j.chc.2022.07.004",
+      "first_author": "West ML",
+      "title": "Cannabis and Psychosis",
+      "journal": "Child Adolesc Psychiatr Clin N Am",
+      "year": "2023"
+    },
+    {
+      "pmid": "34791767",
+      "doi": "10.1111/add.15743",
+      "first_author": "Connor JP",
+      "title": "Clinical management of cannabis withdrawal",
+      "journal": "Addiction",
+      "year": "2022"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "719 to 728"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "719 to 743"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "719 to 793"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "719 to 868"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "719 to 1018"
+    }
+  ]
+}

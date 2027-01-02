@@ -1,0 +1,80 @@
+{
+  "slug": "cacao",
+  "name": "Cacao",
+  "title": "CHOCOLATE",
+  "kind": "stimulant, xanthine, a gentle one",
+  "also_called": [
+    "chocolate",
+    "cocoa",
+    "kakaw"
+  ],
+  "mixture_line": 599,
+  "chemistry": [
+    {
+      "name": "theobromine",
+      "formula": "C7H8N4O2",
+      "weight": 180.16,
+      "pubchem_cid": 5429,
+      "iupac": "3,7-dimethylpurine-2,6-dione",
+      "inchikey": "YAPQBXQYLJRXSA-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "eaten or drunk",
+      "onset": "slowly",
+      "peak": "2 to 3 hours in",
+      "total": "the rest of the afternoon"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/cacao/cacao.shtml"
+    ],
+    "psychonautwiki": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Theobromine",
+      "https://en.wikipedia.org/wiki/Theobroma_cacao"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "30706099",
+      "doi": "10.1007/s00213-019-5172-0",
+      "first_author": "Cova I",
+      "title": "Exploring cocoa properties: is theobromine a cognitive modulator?",
+      "journal": "Psychopharmacology (Berl)",
+      "year": "2019"
+    },
+    {
+      "pmid": "20859797",
+      "doi": "10.1007/978-3-642-13443-2_7",
+      "first_author": "Smit HJ",
+      "title": "Theobromine and the pharmacology of cocoa",
+      "journal": "Handb Exp Pharmacol",
+      "year": "2011"
+    },
+    {
+      "pmid": "9629863",
+      "doi": "10.1023/a:1007976831684",
+      "first_author": "Eteng MU",
+      "title": "Recent advances in caffeine and theobromine toxicities: a review",
+      "journal": "Plant Foods Hum Nutr",
+      "year": "1997"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "599 to 623"
+    }
+  ]
+}

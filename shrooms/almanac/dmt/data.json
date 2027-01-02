@@ -1,0 +1,115 @@
+{
+  "slug": "dmt",
+  "name": "DMT",
+  "title": "DMT",
+  "kind": "psychedelic, tryptamine",
+  "also_called": [
+    "the spirit molecule",
+    "changa when it's on herbs"
+  ],
+  "mixture_line": 776,
+  "chemistry": [
+    {
+      "name": "DMT",
+      "formula": "C12H16N2",
+      "weight": 188.27,
+      "pubchem_cid": 6089,
+      "iupac": "2-(1H-indol-3-yl)-N,N-dimethylethanamine",
+      "inchikey": "DMULVCHRPCFFGV-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "smoked",
+      "onset": "20 to 40 sec",
+      "peak": "2 to 8 min",
+      "total": "5 to 20 min"
+    }
+  ],
+  "tolerance": "doesn't seem to build",
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [
+      "Tramadol"
+    ],
+    "iffy": [
+      "Cannabis",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/dmt/dmt.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/DMT"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Dimethyltryptamine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "29095071",
+      "doi": "10.1177/0269881117736919",
+      "first_author": "Nichols DE",
+      "title": "N,N-dimethyltryptamine and the pineal gland: Separating fact from myth",
+      "journal": "J Psychopharmacol",
+      "year": "2018"
+    },
+    {
+      "pmid": "27126737",
+      "doi": "10.1016/j.brainresbull.2016.04.016",
+      "first_author": "Carbonaro TM",
+      "title": "Neuropharmacology of N,N-dimethyltryptamine",
+      "journal": "Brain Res Bull",
+      "year": "2016"
+    },
+    {
+      "pmid": "35695604",
+      "doi": "10.1177/02698811221104054",
+      "first_author": "Jiménez JH",
+      "title": "Significance of mammalian N, N-dimethyltryptamine (DMT): A 60-year-old debate",
+      "journal": "J Psychopharmacol",
+      "year": "2022"
+    },
+    {
+      "pmid": "38363085",
+      "doi": "10.1177/10915818241230916",
+      "first_author": "White E",
+      "title": "Ayahuasca and Dimethyltryptamine Adverse Events and Toxicity Analysis: A Systematic Thematic Review",
+      "journal": "Int J Toxicol",
+      "year": "2024"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "776 to 785"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "776 to 800"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "776 to 850"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "776 to 925"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "776 to 1075"
+    }
+  ]
+}

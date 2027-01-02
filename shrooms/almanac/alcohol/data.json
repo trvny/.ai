@@ -1,0 +1,132 @@
+{
+  "slug": "alcohol",
+  "name": "Alcohol",
+  "title": "BOOZE",
+  "kind": "depressant",
+  "also_called": [
+    "booze",
+    "sauce",
+    "hooch"
+  ],
+  "mixture_line": 119,
+  "chemistry": [
+    {
+      "name": "ethanol",
+      "formula": "C2H6O",
+      "weight": 46.07,
+      "pubchem_cid": 702,
+      "iupac": "ethanol",
+      "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "2 to 5 min",
+      "peak": "30 to 90 min",
+      "total": "1.5 to 5 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "Depressants",
+      "Dissociatives",
+      "Benzodiazepines",
+      "DXM",
+      "GHB",
+      "GBL",
+      "Ketamine",
+      "MXE",
+      "Opioids",
+      "Tramadol"
+    ],
+    "unsafe": [
+      "Cocaine",
+      "MAOIs",
+      "PCP",
+      "ALDH2 inhibitors",
+      "Hepatotoxic drugs"
+    ],
+    "iffy": [
+      "Stimulants",
+      "Cannabis",
+      "Amphetamines",
+      "AMT",
+      "MDMA",
+      "Nitrous",
+      "SSRIs"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/alcohol/alcohol.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Alcohol"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Alcohol_(drug)"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "41077052",
+      "doi": "10.1016/S0140-6736(25)01496-5",
+      "first_author": "Rehm J",
+      "title": "Alcohol use disorders",
+      "journal": "Lancet",
+      "year": "2025"
+    },
+    {
+      "pmid": "35461626",
+      "doi": "10.1016/j.emc.2022.01.012",
+      "first_author": "Ross JA",
+      "title": "Toxic Alcohol Poisoning",
+      "journal": "Emerg Med Clin North Am",
+      "year": "2022"
+    },
+    {
+      "pmid": "34836193",
+      "doi": "10.3390/nu13113938",
+      "first_author": "Nutt D",
+      "title": "Alcohol and the Brain",
+      "journal": "Nutrients",
+      "year": "2021"
+    },
+    {
+      "pmid": "34684419",
+      "doi": "10.3390/nu13103419",
+      "first_author": "Roerecke M",
+      "title": "Alcohol's Impact on the Cardiovascular System",
+      "journal": "Nutrients",
+      "year": "2021"
+    },
+    {
+      "pmid": "34684453",
+      "doi": "10.3390/nu13103452",
+      "first_author": "Popova S",
+      "title": "Alcohol's Impact on the Fetus",
+      "journal": "Nutrients",
+      "year": "2021"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "One",
+      "lines": 10,
+      "read": "119 to 128"
+    },
+    {
+      "dose": "Two",
+      "lines": 10,
+      "read": "129 to 138"
+    },
+    {
+      "dose": "Three",
+      "lines": 10,
+      "read": "139 to 148"
+    }
+  ]
+}

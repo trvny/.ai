@@ -1,0 +1,111 @@
+{
+  "slug": "lsa",
+  "name": "LSA",
+  "title": "MORNING GLORY",
+  "kind": "psychedelic, lysergamide",
+  "also_called": [
+    "ergine",
+    "ololiuhqui",
+    "heavenly blue",
+    "woodrose"
+  ],
+  "mixture_line": 839,
+  "chemistry": [
+    {
+      "name": "ergine (LSA)",
+      "formula": "C16H17N3O",
+      "weight": 267.33,
+      "pubchem_cid": 442072,
+      "iupac": "(6aR,9R)-7-methyl-6,6a,8,9-tetrahydro-4H-indolo[4,3-fg]quinoline-9-carboxamide",
+      "inchikey": "GENAHGKEFJLNJB-QMTHXVAHSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "seeds, eaten",
+      "onset": "20 min to 3 hours",
+      "peak": "",
+      "total": "4 to 10 hours"
+    }
+  ],
+  "tolerance": "shows up right away, all gone in 7 days",
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [
+      "Tramadol"
+    ],
+    "iffy": [
+      "Cannabis",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/morning_glory/morning_glory.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/LSA"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Ergine",
+      "https://en.wikipedia.org/wiki/Ipomoea_tricolor",
+      "https://en.wikipedia.org/wiki/Argyreia_nervosa"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "26873205",
+      "doi": "10.1007/s00216-016-9322-5",
+      "first_author": "Nowak J",
+      "title": "Identification and determination of ergot alkaloids in Morning Glory cultivars",
+      "journal": "Anal Bioanal Chem",
+      "year": "2016"
+    },
+    {
+      "pmid": "23665164",
+      "doi": "10.1016/j.jep.2013.04.044",
+      "first_author": "Paulke A",
+      "title": "Argyreia nervosa (Burm. f.): receptor profiling of lysergic acid amide and other potential psychedelic LSD-like compounds by computational and binding assay approaches",
+      "journal": "J Ethnopharmacol",
+      "year": "2013"
+    },
+    {
+      "pmid": "21893367",
+      "doi": "10.1016/j.nrl.2011.07.003",
+      "first_author": "Carod-Artal FJ",
+      "title": "Hallucinogenic drugs in pre-Columbian Mesoamerican cultures",
+      "journal": "Neurologia",
+      "year": "2015"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "839 to 848"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "839 to 863"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "839 to 913"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "839 to 988"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "839 to 1138"
+    }
+  ]
+}

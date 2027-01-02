@@ -1,0 +1,103 @@
+{
+  "slug": "benzodiazepines",
+  "name": "Benzodiazepines",
+  "title": "DOWNERS",
+  "kind": "depressant",
+  "also_called": [
+    "benzos",
+    "bars",
+    "Valium",
+    "Xanax"
+  ],
+  "mixture_line": 1290,
+  "chemistry": [
+    {
+      "name": "diazepam",
+      "formula": "C16H13ClN2O",
+      "weight": 284.74,
+      "pubchem_cid": 3016,
+      "iupac": "7-chloro-1-methyl-5-phenyl-3H-1,4-benzodiazepin-2-one",
+      "inchikey": "AAOVKJBEBIDNHE-UHFFFAOYSA-N"
+    },
+    {
+      "name": "alprazolam",
+      "formula": "C17H13ClN4",
+      "weight": 308.8,
+      "pubchem_cid": 2118,
+      "iupac": "8-chloro-1-methyl-6-phenyl-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepine",
+      "inchikey": "VREFGVBLTWBCJP-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "diazepam, swallowed",
+      "onset": "20 to 40 min",
+      "peak": "60 to 90 min",
+      "total": "4 to 8 hours"
+    },
+    {
+      "how": "alprazolam, swallowed",
+      "onset": "15 to 30 min",
+      "peak": "1 to 2 hours",
+      "total": "6 to 8 hours"
+    }
+  ],
+  "tolerance": "a couple of days of steady use does it, all gone in 7 to 14 days",
+  "interactions": {
+    "dangerous": [
+      "Depressants",
+      "Dissociatives",
+      "Stimulants"
+    ],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/pharms/diazepam/diazepam.shtml",
+      "https://www.erowid.org/pharms/alprazolam/alprazolam.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Diazepam",
+      "https://psychonautwiki.org/wiki/Alprazolam"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Benzodiazepine",
+      "https://en.wikipedia.org/wiki/Diazepam"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "34823725",
+      "doi": "10.1016/j.mcna.2021.08.012",
+      "first_author": "Peng L",
+      "title": "Benzodiazepines and Related Sedatives",
+      "journal": "Med Clin North Am",
+      "year": "2022"
+    },
+    {
+      "pmid": "15460178",
+      "doi": "10.1592/phco.24.13.1177.38089",
+      "first_author": "Mancuso CE",
+      "title": "Paradoxical reactions to benzodiazepines: literature review and treatment options",
+      "journal": "Pharmacotherapy",
+      "year": "2004"
+    },
+    {
+      "pmid": "30628916",
+      "doi": "10.1097/GRF.0000000000000417",
+      "first_author": "Shyken JM",
+      "title": "Benzodiazepines in Pregnancy",
+      "journal": "Clin Obstet Gynecol",
+      "year": "2019"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "1290 to 1314"
+    }
+  ]
+}

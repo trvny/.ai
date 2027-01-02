@@ -1,0 +1,124 @@
+{
+  "slug": "methamphetamine",
+  "name": "Methamphetamine",
+  "title": "CRANK",
+  "kind": "stimulant, amphetamine",
+  "also_called": [
+    "crank",
+    "crystal",
+    "ice",
+    "tina"
+  ],
+  "mixture_line": 1159,
+  "chemistry": [
+    {
+      "name": "methamphetamine",
+      "formula": "C10H15N",
+      "weight": 149.23,
+      "pubchem_cid": 10836,
+      "iupac": "(2S)-N-methyl-1-phenylpropan-2-amine",
+      "inchikey": "MYWUZJCMWCOHBA-VIFPVBQESA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "3 to 5 min",
+      "peak": "1.5 to 3 hours",
+      "total": "4 to 7 hours"
+    },
+    {
+      "how": "swallowed",
+      "onset": "15 to 45 min",
+      "peak": "3 to 5 hours",
+      "total": "8 to 12 hours"
+    },
+    {
+      "how": "smoked",
+      "onset": "7 to 10 sec",
+      "peak": "1 to 3 hours",
+      "total": "2 to 6 hours"
+    }
+  ],
+  "tolerance": "builds fast with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "Tramadol",
+      "aMT",
+      "MAOIs"
+    ],
+    "unsafe": [
+      "DXM",
+      "PCP",
+      "25x-NBOMe",
+      "2C-T-x",
+      "5-MeO-xxT",
+      "DOx"
+    ],
+    "iffy": [
+      "Alcohol",
+      "GHB",
+      "GBL",
+      "Opioids",
+      "Cocaine",
+      "Cannabis",
+      "Caffeine",
+      "Ketamine",
+      "Methoxetamine",
+      "Psychedelics"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/meth/meth.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Methamphetamine"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Methamphetamine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "38320504",
+      "doi": "10.1056/EVIDra2300160",
+      "first_author": "Coffin PO",
+      "title": "Methamphetamine Toxicities and Clinical Management",
+      "journal": "NEJM Evid",
+      "year": "2023"
+    },
+    {
+      "pmid": "31433698",
+      "doi": "10.1161/ATVBAHA.119.312461",
+      "first_author": "Kevil CG",
+      "title": "Methamphetamine Use and Cardiovascular Disease",
+      "journal": "Arterioscler Thromb Vasc Biol",
+      "year": "2019"
+    },
+    {
+      "pmid": "32267484",
+      "doi": "10.1001/jamapsychiatry.2020.0246",
+      "first_author": "Paulus MP",
+      "title": "Neurobiology, Clinical Presentation, and Treatment of Methamphetamine Use Disorder: A Review",
+      "journal": "JAMA Psychiatry",
+      "year": "2020"
+    },
+    {
+      "pmid": "34186102",
+      "doi": "10.1016/j.expneurol.2021.113795",
+      "first_author": "Jayanthi S",
+      "title": "Neurotoxicity of methamphetamine: Main effects and mechanisms",
+      "journal": "Exp Neurol",
+      "year": "2021"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "All of it",
+      "lines": 40,
+      "read": "1159 to 1198"
+    }
+  ]
+}

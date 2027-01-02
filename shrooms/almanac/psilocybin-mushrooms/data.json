@@ -1,0 +1,135 @@
+{
+  "slug": "psilocybin-mushrooms",
+  "name": "Mushrooms",
+  "title": "THE MUSHROOMS",
+  "kind": "psychedelic, tryptamine",
+  "also_called": [
+    "shrooms",
+    "caps",
+    "magic mushrooms",
+    "teonanácatl"
+  ],
+  "mixture_line": 79,
+  "chemistry": [
+    {
+      "name": "psilocybin",
+      "formula": "C12H17N2O4P",
+      "weight": 284.25,
+      "pubchem_cid": 10624,
+      "iupac": "[3-[2-(dimethylamino)ethyl]-1H-indol-4-yl] dihydrogen phosphate",
+      "inchikey": "QVDSEJDULKLHCG-UHFFFAOYSA-N"
+    },
+    {
+      "name": "psilocin",
+      "formula": "C12H16N2O",
+      "weight": 204.27,
+      "pubchem_cid": 4980,
+      "iupac": "3-[2-(dimethylamino)ethyl]-1H-indol-4-ol",
+      "inchikey": "SPCIYGNTAMCTRO-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "20 to 45 min",
+      "peak": "2 to 2.5 hours",
+      "total": "6 to 8 hours"
+    }
+  ],
+  "tolerance": "shows up right away, half gone in 3 days, all gone in 7 days",
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [
+      "Tramadol",
+      "Lithium"
+    ],
+    "iffy": [
+      "Cannabis",
+      "Amphetamines",
+      "Cocaine"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/mushrooms/mushrooms.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Psilocybin%20mushrooms"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Psilocybin_mushroom",
+      "https://en.wikipedia.org/wiki/Psilocybin",
+      "https://en.wikipedia.org/wiki/Psilocin"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "28074670",
+      "doi": "10.1080/03602532.2016.1278228",
+      "first_author": "Dinis-Oliveira RJ",
+      "title": "Metabolism of psilocybin and psilocin: clinical and forensic toxicological relevance",
+      "journal": "Drug Metab Rev",
+      "year": "2017"
+    },
+    {
+      "pmid": "34063505",
+      "doi": "10.3390/molecules26102948",
+      "first_author": "Lowe H",
+      "title": "The Therapeutic Potential of Psilocybin",
+      "journal": "Molecules",
+      "year": "2021"
+    },
+    {
+      "pmid": "37844352",
+      "doi": "10.1016/j.psychres.2023.115531",
+      "first_author": "Haikazian S",
+      "title": "Psilocybin-assisted therapy for depression: A systematic review and meta-analysis",
+      "journal": "Psychiatry Res",
+      "year": "2023"
+    },
+    {
+      "pmid": "38692686",
+      "doi": "10.1136/bmj-2023-078084",
+      "first_author": "Metaxa AM",
+      "title": "Efficacy of psilocybin for treating symptoms of depression: systematic review and meta-analysis",
+      "journal": "BMJ",
+      "year": "2024"
+    },
+    {
+      "pmid": "32398764",
+      "doi": "10.1038/s41429-020-0311-8",
+      "first_author": "Nichols DE",
+      "title": "Psilocybin: from ancient magic to modern medicine",
+      "journal": "J Antibiot (Tokyo)",
+      "year": "2020"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "79 to 88"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "79 to 103"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "79 to 153"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "79 to 228"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "79 to 378"
+    }
+  ]
+}

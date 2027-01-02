@@ -1,0 +1,117 @@
+{
+  "slug": "amanita-muscaria",
+  "name": "Amanita muscaria",
+  "title": "THE RED ONE",
+  "kind": "deliriant & sedative",
+  "also_called": [
+    "fly agaric",
+    "mukhomor"
+  ],
+  "mixture_line": 359,
+  "chemistry": [
+    {
+      "name": "muscimol",
+      "formula": "C4H6N2O2",
+      "weight": 114.1,
+      "pubchem_cid": 4266,
+      "iupac": "5-(aminomethyl)-1,2-oxazol-3-one",
+      "inchikey": "ZJQHPWUVQPJPQT-UHFFFAOYSA-N"
+    },
+    {
+      "name": "ibotenic acid",
+      "formula": "C5H6N2O4",
+      "weight": 158.11,
+      "pubchem_cid": 1233,
+      "iupac": "2-amino-2-(3-oxo-1,2-oxazol-5-yl)acetic acid",
+      "inchikey": "IRJCBFDCFXCWGO-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "eaten",
+      "onset": "30 min to 2 hours",
+      "peak": "1 to 3 hours in",
+      "total": "4 to 10 hours, sometimes a day"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/amanitas/amanitas.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Amanita%20muscaria"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Amanita_muscaria",
+      "https://en.wikipedia.org/wiki/Muscimol"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "12747324",
+      "doi": "10.1017/s0953756203007305",
+      "first_author": "Michelot D",
+      "title": "Amanita muscaria: chemistry, biology, toxicology, and ethnomycology",
+      "journal": "Mycol Res",
+      "year": "2003"
+    },
+    {
+      "pmid": "42796518",
+      "doi": "10.3390/molecules31183232",
+      "first_author": "Günther A",
+      "title": "Ibotenic Acid and Muscimol in Amanita muscaria: Chemistry, Sources of Variability, Analytical Determination, and Toxicological Significance",
+      "journal": "Molecules",
+      "year": "2026"
+    },
+    {
+      "pmid": "41441606",
+      "doi": "10.3390/toxins17120570",
+      "first_author": "Stoeva-Grigorova S",
+      "title": "Acute Amanita muscaria Toxicity: A Literature Review and Two Case Reports in Elderly Spouses Following Home Preparation",
+      "journal": "Toxins (Basel)",
+      "year": "2025"
+    },
+    {
+      "pmid": "42272832",
+      "doi": "10.3389/fphar.2026.1838212",
+      "first_author": "Ordak M",
+      "title": "Amanita muscaria in the evolving novel psychoactive substances landscape - toxicological risks and clinical implications: a narrative review",
+      "journal": "Front Pharmacol",
+      "year": "2026"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "359 to 368"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "359 to 383"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "359 to 433"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "359 to 508"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "359 to 658"
+    }
+  ]
+}

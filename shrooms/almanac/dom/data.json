@@ -1,0 +1,97 @@
+{
+  "slug": "dom",
+  "name": "DOM",
+  "title": "STP",
+  "kind": "psychedelic, amphetamine",
+  "also_called": [
+    "STP"
+  ],
+  "mixture_line": 1479,
+  "chemistry": [
+    {
+      "name": "DOM",
+      "formula": "C12H19NO2",
+      "weight": 209.28,
+      "pubchem_cid": 85875,
+      "iupac": "1-(2,5-dimethoxy-4-methylphenyl)propan-2-amine",
+      "inchikey": "NTJQREUGJKIARY-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "1 to 2 hours",
+      "peak": "6 to 8 hours",
+      "total": "12 to 16 hours"
+    }
+  ],
+  "tolerance": "shows up right away, half gone in 3 days, all gone in 7 days",
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [
+      "Tramadol"
+    ],
+    "iffy": [
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/dom/dom.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/DOM"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/2,5-Dimethoxy-4-methylamphetamine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "38419183",
+      "doi": "10.1002/dta.3667",
+      "first_author": "Trout K",
+      "title": "The origin of 2,5-dimethoxy-4-methylamphetamine (DOM, STP)",
+      "journal": "Drug Test Anal",
+      "year": "2024"
+    },
+    {
+      "pmid": "4860952",
+      "doi": "10.1126/science.158.3801.669",
+      "first_author": "Snyder SH",
+      "title": "2,5-dimethoxy-4-methyl-amphetamine (STP): a new hallucinogenic drug",
+      "journal": "Science",
+      "year": "1967"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "1479 to 1488"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "1479 to 1503"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "1479 to 1553"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "1479 to 1628"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "1479 to 1778"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "kava",
+  "name": "Kava",
+  "title": "KAVA",
+  "kind": "depressant",
+  "also_called": [
+    "awa",
+    "yaqona",
+    "sakau",
+    "malok"
+  ],
+  "mixture_line": 1639,
+  "chemistry": [
+    {
+      "name": "kavain",
+      "formula": "C14H14O3",
+      "weight": 230.26,
+      "pubchem_cid": 5281565,
+      "iupac": "(2R)-4-methoxy-2-[(E)-2-phenylethenyl]-2,3-dihydropyran-6-one",
+      "inchikey": "XEAQIWGXBXCYFX-GUOLPTJISA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "drunk",
+      "onset": "20 to 30 min",
+      "peak": "",
+      "total": "a few hours"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [
+      "Depressants",
+      "Dissociatives"
+    ],
+    "unsafe": [],
+    "iffy": [
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/kava/kava.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Kava"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Kava"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "1453702",
+      "doi": "10.1016/0378-8741(92)90003-a",
+      "first_author": "Singh YN",
+      "title": "Kava: an overview",
+      "journal": "J Ethnopharmacol",
+      "year": "1992"
+    },
+    {
+      "pmid": "12535473",
+      "doi": "10.1002/14651858.CD003383",
+      "first_author": "Pittler MH",
+      "title": "Kava extract for treating anxiety",
+      "journal": "Cochrane Database Syst Rev",
+      "year": "2003"
+    },
+    {
+      "pmid": "21073405",
+      "doi": "10.3109/00048674.2010.522554",
+      "first_author": "Sarris J",
+      "title": "Kava: a comprehensive review of efficacy, safety, and psychopharmacology",
+      "journal": "Aust N Z J Psychiatry",
+      "year": "2011"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "One shell",
+      "lines": 10,
+      "read": "1639 to 1648"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "betel",
+  "name": "Betel",
+  "title": "BETEL",
+  "kind": "stimulant",
+  "also_called": [
+    "areca",
+    "paan",
+    "buai",
+    "pinang",
+    "supari"
+  ],
+  "mixture_line": 1719,
+  "chemistry": [
+    {
+      "name": "arecoline",
+      "formula": "C8H13NO2",
+      "weight": 155.19,
+      "pubchem_cid": 2230,
+      "iupac": "methyl 1-methyl-3,6-dihydro-2H-pyridine-5-carboxylate",
+      "inchikey": "HJJPJSXJAXAIPN-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "chewed",
+      "onset": "a few minutes",
+      "peak": "",
+      "total": "under an hour, about"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/betel/betel.shtml"
+    ],
+    "psychonautwiki": [],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Arecoline"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "35459408",
+      "doi": "10.1177/00220345221092751",
+      "first_author": "Warnakulasuriya S",
+      "title": "Areca Nut and Oral Cancer: Evidence from Studies Conducted in Humans",
+      "journal": "J Dent Res",
+      "year": "2022"
+    },
+    {
+      "pmid": "40863067",
+      "doi": "10.3390/dj13080364",
+      "first_author": "Kazemi K",
+      "title": "The Areca Nut and Oral Submucosal Fibrosis: A Narrative Review",
+      "journal": "Dent J (Basel)",
+      "year": "2025"
+    },
+    {
+      "pmid": "36961055",
+      "doi": "10.3390/clinpract13020030",
+      "first_author": "Senevirathna K",
+      "title": "Carcinogenic Effects of Areca Nut and Its Metabolites: A Review of the Experimental Evidence",
+      "journal": "Clin Pract",
+      "year": "2023"
+    },
+    {
+      "pmid": "32569544",
+      "doi": "10.1080/10826084.2019.1686022",
+      "first_author": "Das A",
+      "title": "Areca Nut and Betel Quid Control Interventions: Halting the Epidemic",
+      "journal": "Subst Use Misuse",
+      "year": "2020"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "One leaf",
+      "lines": 10,
+      "read": "1719 to 1728"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "khat",
+  "name": "Khat",
+  "title": "KHAT",
+  "kind": "stimulant, cathinone",
+  "also_called": [
+    "qat",
+    "miraa",
+    "chat"
+  ],
+  "mixture_line": 519,
+  "chemistry": [
+    {
+      "name": "cathinone",
+      "formula": "C9H11NO",
+      "weight": 149.19,
+      "pubchem_cid": 62258,
+      "iupac": "(2S)-2-amino-1-phenylpropan-1-one",
+      "inchikey": "PUAQLLVFLMYYJJ-ZETCQYMHSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "chewed",
+      "onset": "15 min or so",
+      "peak": "",
+      "total": "as long as the leaves hold out"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/khat/khat.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Cathinone"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Khat",
+      "https://en.wikipedia.org/wiki/Cathinone"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "34111184",
+      "doi": "10.1371/journal.pone.0252900",
+      "first_author": "Ahmed A",
+      "title": "Khat and neurobehavioral functions: A systematic review",
+      "journal": "PLoS One",
+      "year": "2021"
+    },
+    {
+      "pmid": "24317389",
+      "doi": "10.1007/s00204-013-1163-9",
+      "first_author": "Valente MJ",
+      "title": "Khat and synthetic cathinones: a review",
+      "journal": "Arch Toxicol",
+      "year": "2014"
+    },
+    {
+      "pmid": "28834423",
+      "doi": "10.1111/jicd.12288",
+      "first_author": "Al-Maweri SA",
+      "title": "Khat (Catha edulis) and its oral health effects: An updated review",
+      "journal": "J Investig Clin Dent",
+      "year": "2018"
+    },
+    {
+      "pmid": "40004630",
+      "doi": "10.3390/jcm14041100",
+      "first_author": "Naeem A",
+      "title": "Understanding the Intricacies of Khat-Associated Cardiovascular Disease",
+      "journal": "J Clin Med",
+      "year": "2025"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Your turn",
+      "lines": 5,
+      "read": "519 to 523"
+    },
+    {
+      "dose": "Their turn",
+      "lines": 5,
+      "read": "524 to 528"
+    },
+    {
+      "dose": "Your turn",
+      "lines": 5,
+      "read": "529 to 533"
+    }
+  ]
+}

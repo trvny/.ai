@@ -1,0 +1,109 @@
+{
+  "slug": "dxm",
+  "name": "DXM",
+  "title": "ROBO",
+  "kind": "dissociative, morphinan",
+  "also_called": [
+    "robo",
+    "tussin",
+    "triple C"
+  ],
+  "mixture_line": 559,
+  "chemistry": [
+    {
+      "name": "dextromethorphan",
+      "formula": "C18H25NO",
+      "weight": 271.4,
+      "pubchem_cid": 5360696,
+      "iupac": "(1S,9S,10S)-4-methoxy-17-methyl-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5-triene",
+      "inchikey": "MKXZASYAUGDDCJ-NJAFHUGGSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "30 to 120 min",
+      "peak": "3 to 6 hours",
+      "total": "8 to 12 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "aMT",
+      "PCP",
+      "MDMA",
+      "Alcohol",
+      "GHB",
+      "GBL",
+      "Opioids",
+      "Tramadol",
+      "MAOIs",
+      "SSRIs",
+      "Antihistamines"
+    ],
+    "unsafe": [
+      "DOx",
+      "25x-NBOMe",
+      "2C-T-x",
+      "5-MeO-xxT",
+      "Amphetamines",
+      "Cocaine",
+      "Bupropion"
+    ],
+    "iffy": [
+      "Benzodiazepines",
+      "Cannabis"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/dxm/dxm.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Dextromethorphan"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Dextromethorphan"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "15572980",
+      "doi": "10.1097/01.pec.0000148039.14588.d0",
+      "first_author": "Boyer EW",
+      "title": "Dextromethorphan abuse",
+      "journal": "Pediatr Emerg Care",
+      "year": "2004"
+    },
+    {
+      "pmid": "37290117",
+      "doi": "10.1021/acschemneuro.3c00088",
+      "first_author": "McClure EW",
+      "title": "Classics in Chemical Neuroscience: Dextromethorphan (DXM)",
+      "journal": "ACS Chem Neurosci",
+      "year": "2023"
+    },
+    {
+      "pmid": "36301443",
+      "doi": "10.1007/s40263-022-00968-4",
+      "first_author": "Keam SJ",
+      "title": "Dextromethorphan/Bupropion: First Approval",
+      "journal": "CNS Drugs",
+      "year": "2022"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "559 to 568"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "559 to 583"
+    }
+  ]
+}

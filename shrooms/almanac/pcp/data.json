@@ -1,0 +1,112 @@
+{
+  "slug": "pcp",
+  "name": "PCP",
+  "title": "PCP",
+  "kind": "dissociative",
+  "also_called": [
+    "angel dust",
+    "sherm",
+    "wet",
+    "the PeaCe Pill"
+  ],
+  "mixture_line": 999,
+  "chemistry": [
+    {
+      "name": "phencyclidine",
+      "formula": "C17H25N",
+      "weight": 243.4,
+      "pubchem_cid": 6468,
+      "iupac": "1-(1-phenylcyclohexyl)piperidine",
+      "inchikey": "JTJMJGYZQZDUJJ-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "3 to 30 min",
+      "peak": "2 to 3 hours",
+      "total": "4 to 6 hours"
+    },
+    {
+      "how": "swallowed",
+      "onset": "30 to 90 min",
+      "peak": "2 to 3 hours",
+      "total": "4 to 8 hours"
+    },
+    {
+      "how": "smoked",
+      "onset": "2 to 20 min",
+      "peak": "2 to 3 hours",
+      "total": "4 to 6 hours"
+    }
+  ],
+  "tolerance": "builds with steady use, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [
+      "2C-T-x",
+      "aMT",
+      "5-MeO-xxT",
+      "DXM",
+      "GHB",
+      "GBL",
+      "Tramadol",
+      "MAOIs"
+    ],
+    "unsafe": [
+      "DOx",
+      "Amphetamines",
+      "MDMA",
+      "Cocaine",
+      "Alcohol",
+      "Benzodiazepines",
+      "SSRIs"
+    ],
+    "iffy": [
+      "MXE",
+      "Caffeine",
+      "Opioids"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/pcp/pcp.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/PCP"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Phencyclidine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "29953199",
+      "doi": "10.1021/acschemneuro.8b00266",
+      "first_author": "Bertron JL",
+      "title": "DARK Classics in Chemical Neuroscience: Phencyclidine (PCP)",
+      "journal": "ACS Chem Neurosci",
+      "year": "2018"
+    },
+    {
+      "pmid": "30105474",
+      "doi": "10.1007/164_2018_124",
+      "first_author": "Wallach J",
+      "title": "Phencyclidine-Based New Psychoactive Substances",
+      "journal": "Handb Exp Pharmacol",
+      "year": "2018"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "999 to 1008"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "999 to 1023"
+    }
+  ]
+}

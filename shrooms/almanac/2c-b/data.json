@@ -1,0 +1,91 @@
+{
+  "slug": "2c-b",
+  "name": "2C-B",
+  "title": "2C-B",
+  "kind": "psychedelic, phenethylamine",
+  "also_called": [
+    "Nexus",
+    "Erox",
+    "bees"
+  ],
+  "mixture_line": 239,
+  "chemistry": [
+    {
+      "name": "2C-B",
+      "formula": "C10H14BrNO2",
+      "weight": 260.13,
+      "pubchem_cid": 98527,
+      "iupac": "2-(4-bromo-2,5-dimethoxyphenyl)ethanamine",
+      "inchikey": "YMHOBZXQZVXHBM-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "snorted",
+      "onset": "1 to 5 min",
+      "peak": "60 to 90 min",
+      "total": "4 to 6 hours"
+    },
+    {
+      "how": "swallowed",
+      "onset": "20 to 40 min",
+      "peak": "60 to 90 min",
+      "total": "5 to 7 hours"
+    }
+  ],
+  "tolerance": null,
+  "interactions": {
+    "dangerous": [
+      "Lithium"
+    ],
+    "unsafe": [
+      "Tramadol"
+    ],
+    "iffy": [
+      "Cannabis",
+      "Stimulants"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/2cb/2cb.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/2C-B"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/2C-B"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "12632938",
+      "doi": "10.1016/S1355-0306(02)71832-7",
+      "first_author": "Cole MD",
+      "title": "4-Bromo-2,5-dimethoxyphenethylamine (2C-B): a review of the public domain literature",
+      "journal": "Sci Justice",
+      "year": "2002"
+    },
+    {
+      "pmid": "26530501",
+      "doi": "10.1016/j.drugalcdep.2015.10.011",
+      "first_author": "Nugteren-van Lonkhuyzen JJ",
+      "title": "Pharmacokinetics, pharmacodynamics and toxicology of new psychoactive substances (NPS): 2C-B, 4-fluoroamphetamine and benzofurans",
+      "journal": "Drug Alcohol Depend",
+      "year": "2015"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "239 to 263"
+    },
+    {
+      "dose": "A speck more",
+      "lines": 5,
+      "read": "264 to 268"
+    }
+  ]
+}

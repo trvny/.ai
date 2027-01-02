@@ -1,0 +1,115 @@
+{
+  "slug": "mescaline",
+  "name": "Mescaline",
+  "title": "THE CACTUS",
+  "kind": "psychedelic, phenethylamine",
+  "also_called": [
+    "peyote",
+    "San Pedro",
+    "buttons"
+  ],
+  "mixture_line": 279,
+  "chemistry": [
+    {
+      "name": "mescaline",
+      "formula": "C11H17NO3",
+      "weight": 211.26,
+      "pubchem_cid": 4076,
+      "iupac": "2-(3,4,5-trimethoxyphenyl)ethanamine",
+      "inchikey": "RHCSKNNOAZULRK-UHFFFAOYSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "swallowed",
+      "onset": "45 to 90 min",
+      "peak": "4 to 6 hours",
+      "total": "8 to 14 hours"
+    }
+  ],
+  "tolerance": "shows up right away, half gone in 3 days, all gone in 7 days",
+  "interactions": {
+    "dangerous": [
+      "aMT"
+    ],
+    "unsafe": [
+      "Tramadol"
+    ],
+    "iffy": [
+      "5-MeO-xxT",
+      "Cannabis",
+      "Amphetamines",
+      "Cocaine",
+      "MAOIs"
+    ]
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/chemicals/mescaline/mescaline.shtml",
+      "https://www.erowid.org/plants/peyote/peyote.shtml",
+      "https://www.erowid.org/plants/cacti/cacti.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Mescaline"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Mescaline",
+      "https://en.wikipedia.org/wiki/Peyote",
+      "https://en.wikipedia.org/wiki/San_Pedro_cactus"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "36252614",
+      "doi": "10.1016/j.neuropharm.2022.109294",
+      "first_author": "Vamvakopoulou IA",
+      "title": "Mescaline: The forgotten psychedelic",
+      "journal": "Neuropharmacology",
+      "year": "2023"
+    },
+    {
+      "pmid": "29847089",
+      "doi": "10.1021/acschemneuro.8b00215",
+      "first_author": "Cassels BK",
+      "title": "Dark Classics in Chemical Neuroscience: Mescaline",
+      "journal": "ACS Chem Neurosci",
+      "year": "2018"
+    },
+    {
+      "pmid": "30318013",
+      "doi": "10.2174/1874467211666181010154139",
+      "first_author": "Dinis-Oliveira RJ",
+      "title": "Pharmacokinetic and Pharmacodynamic Aspects of Peyote and Mescaline: Clinical and Forensic Repercussions",
+      "journal": "Curr Mol Pharmacol",
+      "year": "2019"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Threshold",
+      "lines": 10,
+      "read": "279 to 288"
+    },
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "279 to 303"
+    },
+    {
+      "dose": "Common",
+      "lines": 75,
+      "read": "279 to 353"
+    },
+    {
+      "dose": "Strong",
+      "lines": 150,
+      "read": "279 to 428"
+    },
+    {
+      "dose": "Heavy",
+      "lines": 300,
+      "read": "279 to 578"
+    }
+  ]
+}

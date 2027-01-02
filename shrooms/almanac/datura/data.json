@@ -1,0 +1,115 @@
+{
+  "slug": "datura",
+  "name": "Datura",
+  "title": "DATURA",
+  "kind": "deliriant, tropane alkaloids",
+  "also_called": [
+    "jimsonweed",
+    "thorn apple",
+    "toloache",
+    "devil's trumpet"
+  ],
+  "mixture_line": 1434,
+  "chemistry": [
+    {
+      "name": "scopolamine",
+      "formula": "C17H21NO4",
+      "weight": 303.35,
+      "pubchem_cid": 3000322,
+      "iupac": "[(1S,2S,4R,5R)-9-methyl-3-oxa-9-azatricyclo[3.3.1.02,4]nonan-7-yl] (2S)-3-hydroxy-2-phenylpropanoate",
+      "inchikey": "STECJAGHUSJQJN-USLFZFAMSA-N"
+    },
+    {
+      "name": "atropine",
+      "formula": "C17H23NO3",
+      "weight": 289.4,
+      "pubchem_cid": 174174,
+      "iupac": "[(1S,5R)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] 3-hydroxy-2-phenylpropanoate",
+      "inchikey": "RKUNBYITZUJHSG-PJPHBNEVSA-N"
+    },
+    {
+      "name": "hyoscyamine",
+      "formula": "C17H23NO3",
+      "weight": 289.4,
+      "pubchem_cid": 154417,
+      "iupac": "[(1R,5S)-8-methyl-8-azabicyclo[3.2.1]octan-3-yl] (2S)-3-hydroxy-2-phenylpropanoate",
+      "inchikey": "RKUNBYITZUJHSG-VFSICIBPSA-N"
+    }
+  ],
+  "routes": [
+    {
+      "how": "eaten",
+      "onset": "30 to 60 min",
+      "peak": "",
+      "total": "24 to 48 hours, now & then two weeks"
+    }
+  ],
+  "tolerance": "builds with repeats, half gone in 3 to 7 days, all gone in 1 to 2 weeks",
+  "interactions": {
+    "dangerous": [],
+    "unsafe": [],
+    "iffy": []
+  },
+  "links": {
+    "erowid": [
+      "https://www.erowid.org/plants/datura/datura.shtml"
+    ],
+    "psychonautwiki": [
+      "https://psychonautwiki.org/wiki/Datura"
+    ],
+    "wikipedia": [
+      "https://en.wikipedia.org/wiki/Datura",
+      "https://en.wikipedia.org/wiki/Scopolamine"
+    ]
+  },
+  "papers": [
+    {
+      "pmid": "34439539",
+      "doi": "10.3390/antiox10081291",
+      "first_author": "Sharma M",
+      "title": "Phytochemistry, Pharmacology, and Toxicology of Datura Species-A Review",
+      "journal": "Antioxidants (Basel)",
+      "year": "2021"
+    },
+    {
+      "pmid": "33946338",
+      "doi": "10.3390/molecules26092629",
+      "first_author": "Cinelli MA",
+      "title": "Alkaloids of the Genus Datura: Review of a Rich Resource for Natural Product Discovery",
+      "journal": "Molecules",
+      "year": "2021"
+    },
+    {
+      "pmid": "35354446",
+      "doi": "10.1186/s12889-022-12854-1",
+      "first_author": "Mutebi RR",
+      "title": "Large outbreak of Jimsonweed (Datura stramonium) poisoning due to consumption of contaminated humanitarian relief food: Uganda, March-April 2019",
+      "journal": "BMC Public Health",
+      "year": "2022"
+    },
+    {
+      "pmid": "6741888",
+      "doi": "10.1001/archpedi.1984.02140460029010",
+      "first_author": "Klein-Schwartz W",
+      "title": "Jimsonweed intoxication in adolescents and young adults",
+      "journal": "Am J Dis Child",
+      "year": "1984"
+    },
+    {
+      "pmid": "14493878",
+      "doi": "10.1056/NEJM196208302670909",
+      "first_author": "ROSEN CS",
+      "title": "Jimson-weed intoxication",
+      "journal": "N Engl J Med",
+      "year": "1962"
+    }
+  ],
+  "license": "CC BY-SA 4.0. Durations, tolerance and interactions adapted from PsychonautWiki and Wikipedia; chemistry from PubChem; citations from PubMed.",
+  "mixture_dose": [
+    {
+      "dose": "Light",
+      "lines": 25,
+      "read": "1434 to 1458"
+    }
+  ]
+}
