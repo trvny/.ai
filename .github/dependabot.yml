@@ -5,7 +5,7 @@ updates:
   - package-ecosystem: "github-actions"
     directories:
       - "/"
-      - "/instruction-rot"
+      - "/.github/actions/instruction-rot"
     schedule:
       interval: "weekly"
       time: "21:37"

@@ -33,7 +33,7 @@ Later layers win. Reusable changes go upstream; local differences stay downstrea
 ├── AGENTS.md      canonical repository guidance
 ├── CLAUDE.md      symlink -> AGENTS.md
 ├── GEMINI.md      symlink -> AGENTS.md
-├── .github/       provider review workflows, validation, wiki deploy
+├── .github/       workflows, shared instruction-rot action, wiki deploy
 ├── docs/          submodule guide, profile reference, Codex workflow
 ├── wiki/          generated reference site (ai.bartek.lol)
 ├── profiles/      base profiles
@@ -42,7 +42,6 @@ Later layers win. Reusable changes go upstream; local differences stay downstrea
 ├── tools/         composition helpers
 ├── tests/         core and repository contract tests
 ├── instructions/  reusable instructions
-├── instruction-rot/  shared action: instruction file checks
 ├── styles/        style guidance
 ├── templates/     project starters
 └── skills/        portable opt-in skills
