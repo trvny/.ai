@@ -22,7 +22,7 @@ fi
 
 # Harness changes, deletions included, re-check everything.
 if ! git -C "$root" diff --quiet "$base" "$head" -- \
-  instruction-rot .github/workflows/instruction-rot.yml; then
+  .github/actions/instruction-rot .github/workflows/instruction-rot.yml; then
   list_all
   exit 0
 fi
